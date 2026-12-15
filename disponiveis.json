@@ -1,41 +1,83 @@
 {
-  "base": "https://f003.backblazeb2.com/file/ffkaraoke-musicas-2026/",
-  "musicas": [
-    {
-      "k": "m02281",
-      "u": "https://ffkaraoke.github.io/ffk-musicas/m/m02281.mp4",
-      "t": "Nguxi",
-      "a": "Banda Maravilha"
-    },
-    {
-      "k": "m05424",
-      "f": "Ivan Alekxei - Mô Kota - KARAOKE.mp4",
-      "t": "Mô Kota",
-      "a": "Ivan Alekxei"
-    },
-    {
-      "k": "m11280",
-      "f": "PERDOA - YOLA SEMEDO KARAOKE.mp4",
-      "t": "Perdoa",
-      "a": "Yola Semedo"
-    },
-    {
-      "k": "m01546",
-      "f": "Alexandre Pires e Seu Jorge - Eu Sou o Samba - Karaoke.mpg.mp4",
-      "t": "Eu Sou o Samba",
-      "a": "Alexandre Pires e Seu Jorge"
-    },
-    {
-      "k": "m07635",
-      "f": "Matias Damasio Amanhã Karaoke.mp4",
-      "t": "Amanhã",
-      "a": "Matias Damásio"
-    },
-    {
-      "k": "m08696",
-      "f": "FUA - Carlos Burity & Paulo Flores - Poema Do Semba Angolan KARAOKE VR WBV.mp4",
-      "t": "Poema do Semba",
-      "a": "Carlos Burity & Paulo Flores"
-    }
-  ]
+ "base": "https://f003.backblazeb2.com/file/ffkaraoke-musicas-2026/",
+ "musicas": [
+  {
+   "k": "m01546",
+   "f": "Alexandre Pires e Seu Jorge - Eu Sou o Samba - Karaoke.mpg.mp4",
+   "t": "Eu Sou o Samba",
+   "a": "Alexandre Pires e Seu Jorge"
+  },
+  {
+   "k": "bc28764e8",
+   "f": "D Mello - Amor de Maureo  (Karaokê) (1).mp4",
+   "t": "Amor de Maureo (1)",
+   "a": "D Mello"
+  },
+  {
+   "k": "b49a3c94c",
+   "f": "FUA - Carlos Burity & Paulo Flores - Poema Do Semba  Angolan KARAOKE VR WBV.mp4",
+   "t": "Carlos Burity & Paulo Flores",
+   "a": "FUA"
+  },
+  {
+   "k": "b15598787",
+   "f": "Halison Paixão - Viver É Só Isso Karaoke EA (1).mp4",
+   "t": "Viver É Só Isso EA (1)",
+   "a": "Halison Paixão"
+  },
+  {
+   "k": "m05424",
+   "f": "Ivan Alekxei - Mô Kota - KARAOKE.mp4",
+   "t": "Mô Kota",
+   "a": "Ivan Alekxei"
+  },
+  {
+   "k": "b11a4227b",
+   "f": "Kalibrados   Luanda karaoke.mp4",
+   "t": "Kalibrados Luanda",
+   "a": ""
+  },
+  {
+   "k": "bd334be43",
+   "f": "Kueno Aionda - Me Aceita (Karaoke) (1).mp4",
+   "t": "Me Aceita (1)",
+   "a": "Kueno Aionda"
+  },
+  {
+   "k": "m07635",
+   "f": "Matias Damasio Amanhã Karaoke.mp4",
+   "t": "Amanhã",
+   "a": "Matias Damásio"
+  },
+  {
+   "k": "b8e40e9b4",
+   "f": "Nilton G - Poema de Amor ( Karaoke BY Nazri ).mp4",
+   "t": "Poema de Amor",
+   "a": "Nilton G"
+  },
+  {
+   "k": "bd2ba4960",
+   "f": "No Love Allowed - Rihanna _ Karaoke Version _ KaraFun.mp4",
+   "t": "Rihanna Version _ KaraFun",
+   "a": "No Love Allowed"
+  },
+  {
+   "k": "m11280",
+   "f": "PERDOA - YOLA SEMEDO KARAOKE.mp4",
+   "t": "Perdoa",
+   "a": "Yola Semedo"
+  },
+  {
+   "k": "b400fed67",
+   "f": "Punidor feat Tito Paris Chega Mais Perto Karaoke (IP KARAOKE).mp4",
+   "t": "Punidor feat Tito Paris Chega Mais Perto",
+   "a": ""
+  },
+  {
+   "k": "b8ad4db2f",
+   "f": "Puto Portugues - Casa da Sogra (KARAOKE) (1).mp4",
+   "t": "Casa da Sogra (1)",
+   "a": "Puto Portugues"
+  }
+ ]
 }
