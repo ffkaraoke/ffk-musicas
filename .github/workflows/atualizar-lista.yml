@@ -17,7 +17,7 @@ jobs:
         env:
           B2_KEY_ID: ${{ secrets.B2_KEY_ID }}
           B2_APP_KEY: ${{ secrets.B2_APP_KEY }}
-        run: python3 .github/ffk-nuvem.py
+        run: python3 ffk-nuvem.py
       - name: Guardar se mudou
         run: |
           if [ -n "$(git status --porcelain disponiveis.json)" ]; then
