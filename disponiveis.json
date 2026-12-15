@@ -1,0 +1,41 @@
+{
+  "base": "https://f003.backblazeb2.com/file/ffkaraoke-musicas-2026/",
+  "musicas": [
+    {
+      "k": "m02281",
+      "u": "https://ffkaraoke.github.io/ffk-musicas/m/m02281.mp4",
+      "t": "Nguxi",
+      "a": "Banda Maravilha"
+    },
+    {
+      "k": "m05424",
+      "f": "Ivan Alekxei - Mô Kota - KARAOKE.mp4",
+      "t": "Mô Kota",
+      "a": "Ivan Alekxei"
+    },
+    {
+      "k": "m11280",
+      "f": "PERDOA - YOLA SEMEDO KARAOKE.mp4",
+      "t": "Perdoa",
+      "a": "Yola Semedo"
+    },
+    {
+      "k": "m01546",
+      "f": "Alexandre Pires e Seu Jorge - Eu Sou o Samba - Karaoke.mpg.mp4",
+      "t": "Eu Sou o Samba",
+      "a": "Alexandre Pires e Seu Jorge"
+    },
+    {
+      "k": "m07635",
+      "f": "Matias Damasio Amanhã Karaoke.mp4",
+      "t": "Amanhã",
+      "a": "Matias Damásio"
+    },
+    {
+      "k": "m08696",
+      "f": "FUA - Carlos Burity & Paulo Flores - Poema Do Semba Angolan KARAOKE VR WBV.mp4",
+      "t": "Poema do Semba",
+      "a": "Carlos Burity & Paulo Flores"
+    }
+  ]
+}
