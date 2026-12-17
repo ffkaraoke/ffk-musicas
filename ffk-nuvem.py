@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 # FF KARAOKE - lê os ficheiros do seu bucket Backblaze e cria o disponiveis.json
+# Corra no SEU computador. As chaves ficam só na memória deste programa (nunca são gravadas nem enviadas a ninguém).
 import base64, getpass, hashlib, json, os, re, sys, urllib.request, urllib.parse
+
+# Endereço do acelerador Cloudflare (Worker). Deixe vazio para usar o Backblaze directo.
+# Exemplo: BASE_CLOUDFLARE = 'https://ffk-musicas.O-SEU-NOME.workers.dev/'
+BASE_CLOUDFLARE = 'https://ffk-musicas.ffkaraoke.workers.dev/'
 
 API = os.environ.get('FFK_B2_API', 'https://api.backblazeb2.com')
 BUCKET = 'ffkaraoke-musicas-2026'
@@ -22,7 +27,7 @@ def titulo_cantor(nome):
     n = limpa(nome)
     p = [x.strip() for x in re.split(r'\s+[-–—]\s+', n) if x.strip()]
     if len(p) >= 2:
-        return p[1], p[0]
+        return p[1], p[0]          # "Cantor - Título"  ->  título, cantor
     return (p[0] if p else nome), ''
 
 def main():
@@ -38,6 +43,8 @@ def main():
         lb = pede(a['apiUrl'] + '/b2api/v2/b2_list_buckets', {'accountId': a['accountId'], 'bucketName': BUCKET}, {'Authorization': a['authorizationToken']})
         bid = lb['buckets'][0]['bucketId']
     base = a['downloadUrl'].rstrip('/') + '/file/' + nome_b + '/'
+    if BASE_CLOUDFLARE.strip():
+        base = BASE_CLOUDFLARE.strip().rstrip('/') + '/'
     antigos = {}
     if os.path.exists(SAIDA):
         try:
@@ -61,6 +68,8 @@ def main():
         musicas.append({'k': 'b' + hashlib.sha1(f.encode('utf-8')).hexdigest()[:8], 'f': f, 't': t, 'a': c})
     json.dump({'base': base, 'musicas': musicas}, open(SAIDA, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('\nPronto: %d músicas escritas em %s' % (len(musicas), SAIDA))
+    print('Abra o ficheiro e corrija os títulos/cantores que ficaram trocados (campos "t" e "a").')
+    print('Depois carregue o %s na raiz do repositório ffk-musicas (Upload files).' % SAIDA)
 
 if __name__ == '__main__':
     try:
