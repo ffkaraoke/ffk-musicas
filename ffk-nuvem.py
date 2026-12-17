@@ -5,7 +5,7 @@ import base64, getpass, hashlib, json, os, re, sys, urllib.request, urllib.parse
 
 # Endereço do acelerador Cloudflare (Worker). Deixe vazio para usar o Backblaze directo.
 # Exemplo: BASE_CLOUDFLARE = 'https://ffk-musicas.O-SEU-NOME.workers.dev/'
-BASE_CLOUDFLARE = 'https://ffk-musicas.ffkaraoke.workers.dev/'
+BASE_CLOUDFLARE = 'https://ffk-musicas.ffkaraokee.workers.dev/'
 
 API = os.environ.get('FFK_B2_API', 'https://api.backblazeb2.com')
 BUCKET = 'ffkaraoke-musicas-2026'
