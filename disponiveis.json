@@ -1,11 +1,17 @@
 {
- "base": "https://f003.backblazeb2.com/file/ffkaraoke-musicas-2026/",
+ "base": "https://ffk-musicas.ffkaraokee.workers.dev/",
  "musicas": [
   {
    "k": "m01546",
    "f": "Alexandre Pires e Seu Jorge - Eu Sou o Samba - Karaoke.mpg.mp4",
    "t": "Eu Sou o Samba",
    "a": "Alexandre Pires e Seu Jorge"
+  },
+  {
+   "k": "bee54388b",
+   "f": "boneco.mp4",
+   "t": "boneco",
+   "a": ""
   },
   {
    "k": "bc28764e8",
