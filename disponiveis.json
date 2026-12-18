@@ -2,15 +2,615 @@
  "base": "https://ffk-musicas.ffkaraokee.workers.dev/",
  "musicas": [
   {
+   "k": "b2c13c481",
+   "f": "07353 - Lindomar Castilho - EU AMO SUA MÃE -==Karaoke–Videoke – Playback - Raf electronics.mp4",
+   "t": "Lindomar Castilho",
+   "a": "07353"
+  },
+  {
+   "k": "b060e6868",
+   "f": "12 HORAS - Dilsinho (KARAOKÊ VERSION).mp4",
+   "t": "Dilsinho",
+   "a": "12 HORAS"
+  },
+  {
+   "k": "baf11cf48",
+   "f": "26 de dezembro.mp4",
+   "t": "26 de dezembro",
+   "a": ""
+  },
+  {
+   "k": "be3cbc445",
+   "f": "2Pac   Me And My Girlfriend   clay wood karaok[1].mp4",
+   "t": "2Pac Me And My Girlfriend clay wood [1]",
+   "a": ""
+  },
+  {
+   "k": "b64b16b79",
+   "f": "2Pac ft. Eric Williams - Do For Love (Funbox Karaoke, 1998) - Funbox Karaoke (360p, h264, youtube).mp4",
+   "t": "Do For Love",
+   "a": "2Pac ft. Eric Williams"
+  },
+  {
+   "k": "bf1b9ba0f",
+   "f": "2Pac u0026 Eric Williams   Do For Love (Funbox Karaoke, 1998[1].mp4",
+   "t": "2Pac u0026 Eric Williams Do For Love",
+   "a": ""
+  },
+  {
+   "k": "b7d68a059",
+   "f": "3 Finer - Gucci (Karaoke) - Netinho Karaoke (720p, h264, youtube).mp4",
+   "t": "Gucci",
+   "a": "3 Finer"
+  },
+  {
+   "k": "b22c888ef",
+   "f": "50 Cent - P.I.M.P. (Karaoke).mp4",
+   "t": "P.I.M.P.",
+   "a": "50 Cent"
+  },
+  {
+   "k": "b571e0053",
+   "f": "911.mp4",
+   "t": "911",
+   "a": ""
+  },
+  {
+   "k": "b498a9d1f",
+   "f": "@Karaoke Azda - Franco Luambo Makiadi.mp4",
+   "t": "Franco Luambo Makiadi",
+   "a": "@ Azda"
+  },
+  {
+   "k": "bb4fbbc41",
+   "f": "__ Karaoke __ Chitãozinho e Xororó __ Inseparáveis __.mp4",
+   "t": "Chitãozinho e Xororó __ Inseparáveis",
+   "a": ""
+  },
+  {
+   "k": "b0aee0209",
+   "f": "__ Karaoke __ Se For Pra Judiar __ Zezé di Camargo e Luciano __.mp4",
+   "t": "Se For Pra Judiar __ Zezé di Camargo e Luciano",
+   "a": ""
+  },
+  {
+   "k": "b6f35dcf9",
+   "f": "A GENTE FICA SEM SE AMAR - Zezé Di Camargo & Luciano (KARAOKÊ VERSION) - Sfalsin Produções Karaokê (480p, h264, youtube).mp4",
+   "t": "Zezé Di Camargo & Luciano",
+   "a": "A GENTE FICA SEM SE AMAR"
+  },
+  {
+   "k": "b494bcb51",
+   "f": "A QUEIMA ROUPA-ZEZE DE CAMARGO.mp4",
+   "t": "A QUEIMA ROUPA-ZEZE DE CAMARGO",
+   "a": ""
+  },
+  {
+   "k": "bf7b365a4",
+   "f": "ABBA - I Have A Dream (Karaoke Version).mp4",
+   "t": "I Have A Dream",
+   "a": "ABBA"
+  },
+  {
+   "k": "b4587fc0d",
+   "f": "Adele - Make You Feel My Love (Karaoke Version).mp4",
+   "t": "Make You Feel My Love",
+   "a": "Adele"
+  },
+  {
+   "k": "b5b8b6074",
+   "f": "Adriana Mezzadri  Marcas de Ayer (Karaoke).mp4",
+   "t": "Adriana Mezzadri Marcas de Ayer",
+   "a": ""
+  },
+  {
+   "k": "b8db0777e",
+   "f": "AGEPE.MAMA.mp4",
+   "t": "AGEPE.MAMA",
+   "a": ""
+  },
+  {
+   "k": "b70f49de8",
+   "f": "Agnaldo Timóteo Deixe me outro dia menos hoje Karaokê.mp4",
+   "t": "Agnaldo Timóteo Deixe me outro dia menos hoje",
+   "a": ""
+  },
+  {
+   "k": "be02879c6",
+   "f": "Ai se eu te pego (live) - Michel Teló _ Karaoke Version _ KaraFun (1).mp4",
+   "t": "Michel Teló Version _ KaraFun (1)",
+   "a": "Ai se eu te pego (live)"
+  },
+  {
+   "k": "bc43b248c",
+   "f": "Ai se eu te pego (live) - Michel Teló _ Karaoke Version _ KaraFun.mp4",
+   "t": "Michel Teló Version _ KaraFun",
+   "a": "Ai se eu te pego (live)"
+  },
+  {
+   "k": "b18468a9f",
+   "f": "Alcione  A Loba  Karaokê.mp4",
+   "t": "Alcione A Loba",
+   "a": ""
+  },
+  {
+   "k": "b72049f6c",
+   "f": "Alexandre Pires - Bum Bum Bum (Versão Karaokê) (1).mp4",
+   "t": "Bum Bum Bum (1)",
+   "a": "Alexandre Pires"
+  },
+  {
+   "k": "be7e749d3",
+   "f": "Alexandre Pires - Bum Bum Bum (Versão Karaokê).mp4",
+   "t": "Bum Bum Bum",
+   "a": "Alexandre Pires"
+  },
+  {
    "k": "m01546",
    "f": "Alexandre Pires e Seu Jorge - Eu Sou o Samba - Karaoke.mpg.mp4",
    "t": "Eu Sou o Samba",
    "a": "Alexandre Pires e Seu Jorge"
   },
   {
+   "k": "bcb4bbf30",
+   "f": "Alicia Keys - Love Looks Better (Karaokeversion).mp4",
+   "t": "Love Looks Better",
+   "a": "Alicia Keys"
+  },
+  {
+   "k": "bbead5841",
+   "f": "All My Life by K-Ci & JoJo (Karaoke  Lower Key) - Pinoy Karaoke 2019 (1080p, h264, youtube).mp4",
+   "t": "Pinoy 2019 (1080p, h264, youtube)",
+   "a": "All My Life by K-Ci & JoJo"
+  },
+  {
+   "k": "b358f03a6",
+   "f": "AMANHA DE MANHA-MATIAS.mp4",
+   "t": "AMANHA DE MANHA-MATIAS",
+   "a": ""
+  },
+  {
+   "k": "bcb437c07",
+   "f": "Amor de Fim de Noite - Orochi (Karaokê Version).mp4",
+   "t": "Orochi",
+   "a": "Amor de Fim de Noite"
+  },
+  {
+   "k": "b08439136",
+   "f": "AMOR MELAÇO IRMÃOS ALMEIDA KARAOKE.mp4",
+   "t": "AMOR MELAÇO IRMÃOS ALMEIDA",
+   "a": ""
+  },
+  {
+   "k": "bc07b09fd",
+   "f": "AMOR QUE DOI E CASTIGA-CARLOS BURITY.mp4",
+   "t": "AMOR QUE DOI E CASTIGA-CARLOS BURITY",
+   "a": ""
+  },
+  {
+   "k": "b24a9b5cf",
+   "f": "Ana Belén - Derroche - karaoke Instrumental.mp4",
+   "t": "Derroche",
+   "a": "Ana Belén"
+  },
+  {
+   "k": "b94e1415a",
+   "f": "Anderson Mario - Se Controla [Karaoke].mp4",
+   "t": "Se Controla",
+   "a": "Anderson Mario"
+  },
+  {
+   "k": "b3c4905ba",
+   "f": "Anderson Mário  Pobreza Karaoke EA.mp4",
+   "t": "Anderson Mário Pobreza EA",
+   "a": ""
+  },
+  {
+   "k": "b810630ae",
+   "f": "Anderson Mário - Pobreza Karaoke EA.mp4",
+   "t": "Pobreza EA",
+   "a": "Anderson Mário"
+  },
+  {
+   "k": "b735bb1bf",
+   "f": "André Mingas-Tons de Azul(Karaoke) (1).mp4",
+   "t": "André Mingas-Tons de Azul (1)",
+   "a": ""
+  },
+  {
+   "k": "b60be2d57",
+   "f": "André Mingas-Tons de Azul(Karaoke).mp4",
+   "t": "André Mingas-Tons de Azul",
+   "a": ""
+  },
+  {
+   "k": "b4f366fe1",
+   "f": "anjo mulher.mp4",
+   "t": "anjo mulher",
+   "a": ""
+  },
+  {
+   "k": "b38501878",
+   "f": "Anna Joyce  Puro (karaoke).mp4",
+   "t": "Anna Joyce Puro",
+   "a": ""
+  },
+  {
+   "k": "b86dc6968",
+   "f": "ANNA JOYCE -  PROTAGONISTA (LETRA_LYRIC VIDEO).mp4",
+   "t": "PROTAGONISTA (LETRA_LYRIC VIDEO)",
+   "a": "ANNA JOYCE"
+  },
+  {
+   "k": "b3d8f9ce0",
+   "f": "Anna Joyce-Meu(Karaoke).mp4",
+   "t": "Anna Joyce-Meu",
+   "a": ""
+  },
+  {
+   "k": "b1d57af27",
+   "f": "Anna JoyceMeu(Karaoke).mp4",
+   "t": "Anna JoyceMeu",
+   "a": ""
+  },
+  {
+   "k": "b1f3cbc21",
+   "f": "Anselmo Ralph - Recuar _ KARAOKE.mp4",
+   "t": "Recuar",
+   "a": "Anselmo Ralph"
+  },
+  {
+   "k": "b5f238b85",
+   "f": "Anselmo ralph e diogo picarro.mp4",
+   "t": "Anselmo ralph e diogo picarro",
+   "a": ""
+  },
+  {
+   "k": "be218927d",
+   "f": "anselmo ralph super homem 0001.mp4",
+   "t": "anselmo ralph super homem 0001",
+   "a": ""
+  },
+  {
+   "k": "b27d38f20",
+   "f": "Anselmo Ralph-Te quero de volta (karaoke).mp4",
+   "t": "Anselmo Ralph-Te quero de volta",
+   "a": ""
+  },
+  {
+   "k": "b7b069364",
+   "f": "Anselmo RalphPós Casamento (Karaoke).mp4",
+   "t": "Anselmo RalphPós Casamento",
+   "a": ""
+  },
+  {
+   "k": "b7cb208f4",
+   "f": "Ariette Furtado-Cuzé Sta Passa (Karaoke) - Nosso Karaoke - Solta a tua voz (480p, h264, youtube).mp4",
+   "t": "Nosso",
+   "a": "Ariette Furtado-Cuzé Sta Passa"
+  },
+  {
+   "k": "bf7284cc6",
+   "f": "Ary Ft. C4 Pedro - Pensa Bem (Karaoke).mp4",
+   "t": "Pensa Bem",
+   "a": "Ary Ft. C4 Pedro"
+  },
+  {
+   "k": "bbd0f0da3",
+   "f": "Assista ao clipe de No Poço Te Encontrei, sucesso em Os Dez Mandamentos.mp4",
+   "t": "Assista ao clipe de No Poço Te Encontrei, sucesso em Os Dez Mandamentos",
+   "a": ""
+  },
+  {
+   "k": "b4c30283e",
+   "f": "ATÉ QUE DUROU coro + back vocals   PÉRICLES   KARAOKE COMPLETO.mp4",
+   "t": "ATÉ QUE DUROU coro + back vocals PÉRICLES COMPLETO",
+   "a": ""
+  },
+  {
+   "k": "b7c2e8c12",
+   "f": "AYRA STARR - BLOODY SAMARITAN KARAOKE.mp4",
+   "t": "BLOODY SAMARITAN",
+   "a": "AYRA STARR"
+  },
+  {
+   "k": "b7dbbe7c6",
+   "f": "Ayra Starr- Rush (Karaoke Version) (1).mp4",
+   "t": "Ayra Starr- Rush (1)",
+   "a": ""
+  },
+  {
+   "k": "bed1a164d",
+   "f": "Ayra Starr- Rush (Karaoke Version).mp4",
+   "t": "Ayra Starr- Rush",
+   "a": ""
+  },
+  {
+   "k": "bde2b8ffc",
+   "f": "BABETE  KARAOKE  Landrick.mp4",
+   "t": "BABETE Landrick",
+   "a": ""
+  },
+  {
+   "k": "b4b345c37",
+   "f": "Backstreet Boys Incomplete (Instrumental).mp4",
+   "t": "Backstreet Boys Incomplete ( )",
+   "a": ""
+  },
+  {
+   "k": "b3f065f86",
+   "f": "BALÃO MÁGICO - SUPERFANTÁSTICO ( KARAOKE ) - Karaokê Club (480p, h264, youtube).mp4",
+   "t": "SUPERFANTÁSTICO Club (480p, h264, youtube)",
+   "a": "BALÃO MÁGICO"
+  },
+  {
+   "k": "bab69fe93",
+   "f": "BALÃO MÁGICO - SUPERFANTÁSTICO ( KARAOKE ).mp4",
+   "t": "SUPERFANTÁSTICO",
+   "a": "BALÃO MÁGICO"
+  },
+  {
+   "k": "bcf25318c",
+   "f": "Beija-flor _ Karaokê _ Banda Calypso.mp4",
+   "t": "Beija-flor _ Banda Calypso",
+   "a": ""
+  },
+  {
+   "k": "bb8351374",
+   "f": "bel kréati karaoké.mp4",
+   "t": "bel kréati karaoké",
+   "a": ""
+  },
+  {
+   "k": "bed7516c6",
+   "f": "Belina Artur Nunes Karaoke (By Nazri  Lyrics) (IP KARAOKE).mp4",
+   "t": "Belina Artur Nunes (By Nazri )",
+   "a": ""
+  },
+  {
+   "k": "b7f37e328",
+   "f": "Belo - Vi amor no seu olhar (Karaokê).mp4",
+   "t": "Vi amor no seu olhar",
+   "a": "Belo"
+  },
+  {
+   "k": "b5418d0ac",
+   "f": "BEST PART - Daniel Caesar ft. H.E.R. (KARAOKE VERSION) (1).mp4",
+   "t": "Daniel Caesar ft. H.E.R. (1)",
+   "a": "BEST PART"
+  },
+  {
+   "k": "b7e0b6045",
+   "f": "BEST PART - Daniel Caesar ft. H.E.R. (KARAOKE VERSION).mp4",
+   "t": "Daniel Caesar ft. H.E.R.",
+   "a": "BEST PART"
+  },
+  {
+   "k": "ba4eea724",
+   "f": "Beyoncé   Listen Karaoke Version.mp4",
+   "t": "Beyoncé Listen Version",
+   "a": ""
+  },
+  {
+   "k": "b5373a0ae",
+   "f": "Billy Paul - Me And Mrs Jones - Karaoke Version from Zoom Karaoke.mp4",
+   "t": "Me And Mrs Jones Version from Zoom",
+   "a": "Billy Paul"
+  },
+  {
+   "k": "be6e20d07",
+   "f": "Black Lace - Superman - Karaoke Version from Zoom Karaoke.mp4",
+   "t": "Superman Version from Zoom",
+   "a": "Black Lace"
+  },
+  {
+   "k": "ba4f9bbd4",
+   "f": "Bob Marley - I wanna love you Lyrics.mp4",
+   "t": "I wanna love you",
+   "a": "Bob Marley"
+  },
+  {
+   "k": "b7fac29f4",
+   "f": "Bob Marley - Natural Mystic (Versión Karaoke).mp4",
+   "t": "Natural Mystic",
+   "a": "Bob Marley"
+  },
+  {
+   "k": "bd7cd7058",
+   "f": "Bob Marley - One Love ⧸ People Get Ready (Karaoke Version).mp4",
+   "t": "One Love ⧸ People Get Ready",
+   "a": "Bob Marley"
+  },
+  {
+   "k": "bc1d01030",
+   "f": "Bob Marley - Three Little Birds (Karaoke Version).mp4",
+   "t": "Three Little Birds",
+   "a": "Bob Marley"
+  },
+  {
+   "k": "b4116a5e0",
+   "f": "Bob Marley - War (Karaoke) (1).mp4",
+   "t": "War (1)",
+   "a": "Bob Marley"
+  },
+  {
+   "k": "b3fd7c3a5",
+   "f": "Bob Marley - War (Karaoke).mp4",
+   "t": "War",
+   "a": "Bob Marley"
+  },
+  {
+   "k": "bd8b1ab58",
+   "f": "BOB MARLEY-WAR.mp4",
+   "t": "BOB MARLEY-WAR",
+   "a": ""
+  },
+  {
+   "k": "b7d6c2414",
+   "f": "Bom - Ludmilla - Karaokê.mp4",
+   "t": "Ludmilla",
+   "a": "Bom"
+  },
+  {
    "k": "bee54388b",
    "f": "boneco.mp4",
    "t": "boneco",
+   "a": ""
+  },
+  {
+   "k": "b6ac3f6f9",
+   "f": "Britney Spears - Oops!...I Did It Again (Karaoke Version).mp4",
+   "t": "Oops!...I Did It Again",
+   "a": "Britney Spears"
+  },
+  {
+   "k": "b4805b7fb",
+   "f": "Bruna Karla   Apaixonado Coração.mp4",
+   "t": "Bruna Karla Apaixonado Coração",
+   "a": ""
+  },
+  {
+   "k": "b77d019eb",
+   "f": "Bruno M - 1 para 2 karaoke.mp4",
+   "t": "1 para 2",
+   "a": "Bruno M"
+  },
+  {
+   "k": "b48c516ee",
+   "f": "BUBGLE.mp4",
+   "t": "BUBGLE",
+   "a": ""
+  },
+  {
+   "k": "b85f8f0b8",
+   "f": "BUGLE.mp4",
+   "t": "BUGLE",
+   "a": ""
+  },
+  {
+   "k": "b88fe01cc",
+   "f": "BUNGLE BANG HELIA.mp4",
+   "t": "BUNGLE BANG HELIA",
+   "a": ""
+  },
+  {
+   "k": "bad40f103",
+   "f": "C4 Pedro - Morena Achada _ KARAOKE 👌🏾🔥.mp4",
+   "t": "Morena Achada 👌🏾🔥",
+   "a": "C4 Pedro"
+  },
+  {
+   "k": "b1153b384",
+   "f": "Calema - Tudo Por Amor ft. Kataleya (KARAOKE).mp4",
+   "t": "Tudo Por Amor ft. Kataleya",
+   "a": "Calema"
+  },
+  {
+   "k": "b9c41b487",
+   "f": "Camilo Domingos - Maninha My Love karaoke pronto (1).MP4",
+   "t": "Maninha My Love pronto (1)",
+   "a": "Camilo Domingos"
+  },
+  {
+   "k": "b92674b6f",
+   "f": "Carlos Burity - Jingonça Do Macaco Karaoke EA.mp4",
+   "t": "Jingonça Do Macaco EA",
+   "a": "Carlos Burity"
+  },
+  {
+   "k": "bcd72c60c",
+   "f": "CARLOS BURITY JINGONÇA.mp4",
+   "t": "CARLOS BURITY JINGONÇA",
+   "a": ""
+  },
+  {
+   "k": "ba8aa106b",
+   "f": "Casa (Karaoke) - D.A.M.A. _ Buba Espinho..mp4",
+   "t": "D.A.M.A. _ Buba Espinho.",
+   "a": "Casa"
+  },
+  {
+   "k": "b8eda4040",
+   "f": "CEE LO GREEN  CRAZY (LYRICS ON SCREEN).mp4",
+   "t": "CEE LO GREEN CRAZY ( ON SCREEN)",
+   "a": ""
+  },
+  {
+   "k": "bd8d3740d",
+   "f": "Celine Dion - Think Twice - Karaoke Version from Zoom Karaoke.mp4",
+   "t": "Think Twice Version from Zoom",
+   "a": "Celine Dion"
+  },
+  {
+   "k": "b3034aff2",
+   "f": "Celma RIBAS - Fato (letra_karaoke).mp4",
+   "t": "Fato",
+   "a": "Celma RIBAS"
+  },
+  {
+   "k": "b6da4269d",
+   "f": "cesaria evora passeio samba.mp4",
+   "t": "cesaria evora passeio samba",
+   "a": ""
+  },
+  {
+   "k": "b49b92b10",
+   "f": "Changes   2Pac   Karaoke Version   KaraFu.mp4",
+   "t": "Changes 2Pac Version KaraFu",
+   "a": ""
+  },
+  {
+   "k": "bd183328f",
+   "f": "Charanga Habanera - Juana Magdalena KARAOKE + COROS _ VIDEO.mp4",
+   "t": "Juana Magdalena + COROS _ VIDEO",
+   "a": "Charanga Habanera"
+  },
+  {
+   "k": "b919bd795",
+   "f": "Chelsea Dinorath feat Anderson Mario_ - A Toa [Karaoke].mp4",
+   "t": "A Toa",
+   "a": "Chelsea Dinorath feat Anderson Mario_"
+  },
+  {
+   "k": "bfa92a4a6",
+   "f": "Chris Stapleton - Tennessee Whiskey (Karaoke Version).mp4",
+   "t": "Tennessee Whiskey",
+   "a": "Chris Stapleton"
+  },
+  {
+   "k": "bef6b8cc9",
+   "f": "Cio - André Mingas ( Versão Karaôke ).mp4",
+   "t": "André Mingas ( Versão Karaôke )",
+   "a": "Cio"
+  },
+  {
+   "k": "b3a893b22",
+   "f": "Coldplay  Clocks (Karaoke Version).mp4",
+   "t": "Coldplay Clocks",
+   "a": ""
+  },
+  {
+   "k": "bff2dff49",
+   "f": "Coldplay • Trouble (CC) 🎤 [Karaoke] [Instrumental Lyrics].mp4",
+   "t": "Coldplay • Trouble (CC) 🎤 [ ]",
+   "a": ""
+  },
+  {
+   "k": "b8aca3aad",
+   "f": "COLDPLAY-VIVA LA VIDA.mp4",
+   "t": "COLDPLAY-VIVA LA VIDA",
+   "a": ""
+  },
+  {
+   "k": "b98fb8346",
+   "f": "COMERAM A MINHA BANANA.mp4",
+   "t": "COMERAM A MINHA BANANA",
+   "a": ""
+  },
+  {
+   "k": "b61147ba2",
+   "f": "Coolio feat. L.V.  Gangstas Paradise (Karaoke Version).mp4",
+   "t": "Coolio feat. L.V. Gangstas Paradise",
    "a": ""
   },
   {
@@ -20,10 +620,70 @@
    "a": ""
   },
   {
+   "k": "bab8e498e",
+   "f": "CORNO HEAVE C.mp4",
+   "t": "CORNO HEAVE C",
+   "a": ""
+  },
+  {
+   "k": "b082c34c5",
+   "f": "CRHIS BROW-DONT JUDGE ME.mp4",
+   "t": "CRHIS BROW-DONT JUDGE ME",
+   "a": ""
+  },
+  {
+   "k": "b06128e46",
+   "f": "culpados-sandra.mp4",
+   "t": "culpados-sandra",
+   "a": ""
+  },
+  {
+   "k": "b682209fd",
+   "f": "Céline Dion - I Love You (Karaoke Version) - Sing King (360p, h264, youtube).mp4",
+   "t": "I Love You",
+   "a": "Céline Dion"
+  },
+  {
    "k": "bc28764e8",
    "f": "D Mello - Amor de Maureo  (Karaokê) (1).mp4",
    "t": "Amor de Maureo (1)",
    "a": "D Mello"
+  },
+  {
+   "k": "ba8bf5ca6",
+   "f": "Dangerously in Love - Beyoncé _ Karaoke Version _ KaraFun.mp4",
+   "t": "Beyoncé Version _ KaraFun",
+   "a": "Dangerously in Love"
+  },
+  {
+   "k": "bf721a1d2",
+   "f": "David Guetta ft. Usher  - Without You (Karaoke Version).mp4",
+   "t": "Without You",
+   "a": "David Guetta ft. Usher"
+  },
+  {
+   "k": "b0c33ac9c",
+   "f": "DAVIDO WITH YOU.mp4",
+   "t": "DAVIDO WITH YOU",
+   "a": ""
+  },
+  {
+   "k": "b08590982",
+   "f": "Dear Mama   2Pac   Karaoke Version   KaraFu.mp4",
+   "t": "Dear Mama 2Pac Version KaraFu",
+   "a": ""
+  },
+  {
+   "k": "b3955642e",
+   "f": "Dear Mama  2Pac  Karaoke Version  KaraFun.mp4",
+   "t": "Dear Mama 2Pac Version KaraFun",
+   "a": ""
+  },
+  {
+   "k": "bfd7d1c0c",
+   "f": "Defaya Xtrubantu (karaoke).mp4",
+   "t": "Defaya Xtrubantu",
+   "a": ""
   },
   {
    "k": "bea38ef8f",
@@ -38,10 +698,394 @@
    "a": ""
   },
   {
+   "k": "b8d65617b",
+   "f": "DEVOLVER-HELIA.mp4",
+   "t": "DEVOLVER-HELIA",
+   "a": ""
+  },
+  {
+   "k": "be518176c",
+   "f": "DEVOLVER.mp4",
+   "t": "DEVOLVER",
+   "a": ""
+  },
+  {
+   "k": "b48b26dc5",
+   "f": "Dhi Ribeiro  Pra uso exclusivo ( karaoke ).mp4",
+   "t": "Dhi Ribeiro Pra uso exclusivo",
+   "a": ""
+  },
+  {
+   "k": "b5623def7",
+   "f": "DIABICK   BARONA  versão karaoke.mp4",
+   "t": "DIABICK BARONA versão",
+   "a": ""
+  },
+  {
+   "k": "bd19f9a33",
+   "f": "Diabick Barona.mp4",
+   "t": "Diabick Barona",
+   "a": ""
+  },
+  {
+   "k": "b28df0905",
+   "f": "DIE WITH A SMILE - Lady Gaga, Bruno Mars (Karaoke).mp4",
+   "t": "Lady Gaga, Bruno Mars",
+   "a": "DIE WITH A SMILE"
+  },
+  {
+   "k": "b91c8627f",
+   "f": "Disturbed - Criminal [Karaoke] [Instrumental] _ Fun Times Karaoke.mp4",
+   "t": "Criminal [ ] _ Fun Times",
+   "a": "Disturbed"
+  },
+  {
+   "k": "bfe6a139b",
+   "f": "DJ VERIGAL OTIMO.mp4",
+   "t": "DJ VERIGAL OTIMO",
+   "a": ""
+  },
+  {
+   "k": "b40da00f4",
+   "f": "DJAVAN  SE ( KARAOKE ).mp4",
+   "t": "DJAVAN SE",
+   "a": ""
+  },
+  {
+   "k": "b3e1c5502",
+   "f": "DJAVAN - FLÔR DE LIS ( KARAOKE ) (1).mp4",
+   "t": "FLÔR DE LIS (1)",
+   "a": "DJAVAN"
+  },
+  {
+   "k": "bf6776787",
+   "f": "DJAVAN - FLÔR DE LIS ( KARAOKE ).mp4",
+   "t": "FLÔR DE LIS",
+   "a": "DJAVAN"
+  },
+  {
+   "k": "b7c21769d",
+   "f": "DJAVAN - MILAGREIRO ( KARAOKE ).mp4",
+   "t": "MILAGREIRO",
+   "a": "DJAVAN"
+  },
+  {
+   "k": "bf26034c7",
+   "f": "DJAVAN - PETALA ( KARAOKE ).mp4",
+   "t": "PETALA",
+   "a": "DJAVAN"
+  },
+  {
+   "k": "b86c46af4",
+   "f": "Dji Tafinha  Culpado (Karaoke).mp4",
+   "t": "Dji Tafinha Culpado",
+   "a": ""
+  },
+  {
+   "k": "baa48a8ba",
+   "f": "Dji Tafinha  imperfeito (karaoke).mp4",
+   "t": "Dji Tafinha imperfeito",
+   "a": ""
+  },
+  {
+   "k": "bbf4bbf67",
+   "f": "Don Kikas   Angolanamente Sensual Karaoke EA.mp4",
+   "t": "Don Kikas Angolanamente Sensual EA",
+   "a": ""
+  },
+  {
+   "k": "b2f0f4302",
+   "f": "Don't Judge Me - Chris Brown _ Karaoke Version _ KaraFun.mp4",
+   "t": "Chris Brown Version _ KaraFun",
+   "a": "Don't Judge Me"
+  },
+  {
+   "k": "b9fc2592a",
+   "f": "Don't You Remember - Adele (Karaoke Songs With Lyrics - Original Key).mp4",
+   "t": "Adele",
+   "a": "Don't You Remember"
+  },
+  {
+   "k": "b4714fd67",
+   "f": "Dont  Shania Twain (KARAOKE).mp4",
+   "t": "Dont Shania Twain",
+   "a": ""
+  },
+  {
+   "k": "b62401eec",
+   "f": "Eamon - (F It) I Don't Want You Back (Karaoke Version) - PARTY TYME KARAOKE CHANNEL (480p, h264, youtube).mp4",
+   "t": "(F It) I Don't Want You Back",
+   "a": "Eamon"
+  },
+  {
+   "k": "bb63b1088",
+   "f": "Eamon - (F___ It) I Don't Want You Back (Karaoke Version).mp4",
+   "t": "(F___ It) I Don't Want You Back",
+   "a": "Eamon"
+  },
+  {
+   "k": "bc90bc130",
+   "f": "Eddy Grant - I Don't Wanna Dance - Karaoke Version from Zoom Karaoke.mp4",
+   "t": "I Don't Wanna Dance Version from Zoom",
+   "a": "Eddy Grant"
+  },
+  {
+   "k": "b7615cc9d",
+   "f": "Edmazia Mayembe - Álibi Perfeito  (versão Karaokê).mp4",
+   "t": "Álibi Perfeito",
+   "a": "Edmazia Mayembe"
+  },
+  {
+   "k": "bff5c2402",
+   "f": "Edmazia Mayembe Erro Bom Karaoke (IP KARAOKE).mp4",
+   "t": "Edmazia Mayembe Erro Bom",
+   "a": ""
+  },
+  {
+   "k": "b1db84971",
+   "f": "EDUARDO COSTA - SOU SEU FÃ NÚMERO UM ( KARAOKE ).mp4",
+   "t": "SOU SEU FÃ NÚMERO UM",
+   "a": "EDUARDO COSTA"
+  },
+  {
+   "k": "bef6f37bb",
+   "f": "EL TUCANAZO   LOS TUCANES DE TIJUANA KARAOKE.mp4",
+   "t": "EL TUCANAZO LOS TUCANES DE TIJUANA",
+   "a": ""
+  },
+  {
+   "k": "bba9b1636",
+   "f": "Elymar Santos - Amor Sem Censura - KARAOKE.mp4",
+   "t": "Amor Sem Censura",
+   "a": "Elymar Santos"
+  },
+  {
+   "k": "bb212fd16",
+   "f": "Eros Ramazzotti -  Una storia importante (Versione Karaoke Academy Italia) (1).mp4",
+   "t": "Una storia importante (1)",
+   "a": "Eros Ramazzotti"
+  },
+  {
+   "k": "b9ae0a954",
+   "f": "Eros Ramazzotti -  Una storia importante (Versione Karaoke Academy Italia) (2).mp4",
+   "t": "Una storia importante (2)",
+   "a": "Eros Ramazzotti"
+  },
+  {
+   "k": "b10434723",
+   "f": "Eros Ramazzotti -  Una storia importante (Versione Karaoke Academy Italia).mp4",
+   "t": "Una storia importante",
+   "a": "Eros Ramazzotti"
+  },
+  {
+   "k": "bb40eb285",
+   "f": "Eros Ramazzotti - A Mezza Via - Karaoke.mp4",
+   "t": "A Mezza Via",
+   "a": "Eros Ramazzotti"
+  },
+  {
+   "k": "b6eb33c87",
+   "f": "Erro Gostoso - Simone Mendes (Karaokê Version).mp4",
+   "t": "Simone Mendes",
+   "a": "Erro Gostoso"
+  },
+  {
+   "k": "ba5dd76a1",
+   "f": "Esqueça meu coração _ Karaokê _ Banda Calypso.mp4",
+   "t": "Esqueça meu coração _ Banda Calypso",
+   "a": ""
+  },
+  {
+   "k": "b5c424620",
+   "f": "Eu Sei  Karaokê  Papas da Língua (Karaokê Versão).mp4",
+   "t": "Eu Sei Papas da Língua",
+   "a": ""
+  },
+  {
+   "k": "b6c4779c6",
+   "f": "Euclides da Lomba Tchutcha karaoke demo.mp4",
+   "t": "Euclides da Lomba Tchutcha demo",
+   "a": ""
+  },
+  {
+   "k": "b735ec6e2",
+   "f": "Fading Like a Flower - Roxette _ Karaoke Version _ KaraFun.mp4",
+   "t": "Roxette Version _ KaraFun",
+   "a": "Fading Like a Flower"
+  },
+  {
+   "k": "b50bb741f",
+   "f": "Fafa de Belem  - A Queima roupa (Karaoke) - Netinho Karaoke (360p, h264, youtube).mp4",
+   "t": "A Queima roupa",
+   "a": "Fafa de Belem"
+  },
+  {
+   "k": "b448dfdd1",
+   "f": "Fafa de Belem  - A Queima roupa (Karaoke) - Netinho Karaoke (720p, h264, youtube).mp4",
+   "t": "A Queima roupa",
+   "a": "Fafa de Belem"
+  },
+  {
+   "k": "bf7a06174",
+   "f": "Fanatismo   Anselmo Ralph karaoke (1).mp4",
+   "t": "Fanatismo Anselmo Ralph (1)",
+   "a": ""
+  },
+  {
+   "k": "b83b922d1",
+   "f": "Fanatismo   Anselmo Ralph karaoke (2).mp4",
+   "t": "Fanatismo Anselmo Ralph (2)",
+   "a": ""
+  },
+  {
+   "k": "bdb2505f8",
+   "f": "Fanatismo   Anselmo Ralph karaoke (3).mp4",
+   "t": "Fanatismo Anselmo Ralph (3)",
+   "a": ""
+  },
+  {
+   "k": "b6da03daf",
+   "f": "Fanatismo   Anselmo Ralph karaoke.mp4",
+   "t": "Fanatismo Anselmo Ralph",
+   "a": ""
+  },
+  {
+   "k": "b801a8499",
+   "f": "Faouzia, John Legend - Minefields (Karaoke Version).mp4",
+   "t": "Minefields",
+   "a": "Faouzia, John Legend"
+  },
+  {
+   "k": "bea13c438",
+   "f": "FIEL DIDI MONA NDENGUE.mp4",
+   "t": "FIEL DIDI MONA NDENGUE",
+   "a": ""
+  },
+  {
+   "k": "b2b8caa79",
+   "f": "Filho do Zua Anita Karaoke (IP KARAOKE) - IP KARAOKE (480p, h264, youtube).mp4",
+   "t": "IP (480p, h264, youtube)",
+   "a": "Filho do Zua Anita"
+  },
+  {
+   "k": "bcfc650df",
+   "f": "For You · R Kelly karaoke - Theo's Music (1080p, h264, youtube).mp4",
+   "t": "Theo's Music (1080p, h264, youtube)",
+   "a": "For You · R Kelly"
+  },
+  {
+   "k": "bdd79a862",
+   "f": "Frank Sinatra - Fly Me To The Moon (Karaoke Version).mp4",
+   "t": "Fly Me To The Moon",
+   "a": "Frank Sinatra"
+  },
+  {
+   "k": "bddeb5402",
+   "f": "FUA - Badoxa - Homem Que é Homem KARAOKE VR WOBV ANGOLANO.mp4",
+   "t": "Badoxa",
+   "a": "FUA"
+  },
+  {
+   "k": "b0407b85a",
+   "f": "FUA - Carlos Burity & Paulo Flores - Poema Do Semba  Angolan KARAOKE VR WBV - Cyborg Backing Tracks & Karaoke Producers (720p, h264, youtube).mp4",
+   "t": "Carlos Burity & Paulo Flores",
+   "a": "FUA"
+  },
+  {
    "k": "b49a3c94c",
    "f": "FUA - Carlos Burity & Paulo Flores - Poema Do Semba  Angolan KARAOKE VR WBV.mp4",
    "t": "Carlos Burity & Paulo Flores",
    "a": "FUA"
+  },
+  {
+   "k": "b71188b54",
+   "f": "FÉNIX KARAOKE _ LA REINA DEL FLOW.mp4",
+   "t": "FÉNIX _ LA REINA DEL FLOW",
+   "a": ""
+  },
+  {
+   "k": "bf31d281d",
+   "f": "Gangst.mp4",
+   "t": "Gangst",
+   "a": ""
+  },
+  {
+   "k": "bd0b37d94",
+   "f": "GATO SIAMÊS   LUDMILLA & XAMÃ   KARAOKE.mp4",
+   "t": "GATO SIAMÊS LUDMILLA & XAMÃ",
+   "a": ""
+  },
+  {
+   "k": "b6636b2e0",
+   "f": "George Michael - Careless Whisper (Karaoke).mp4",
+   "t": "Careless Whisper",
+   "a": "George Michael"
+  },
+  {
+   "k": "b23e4a05a",
+   "f": "Gerilson Insrael - Estou Paiado (versão Karaokê).mp4",
+   "t": "Estou Paiado",
+   "a": "Gerilson Insrael"
+  },
+  {
+   "k": "b444f238f",
+   "f": "Gilsons - Love Love  (Karaoke).mp4",
+   "t": "Love Love",
+   "a": "Gilsons"
+  },
+  {
+   "k": "b012b1ad4",
+   "f": "Gilsons - Várias Queixas - Karaokê.mp4",
+   "t": "Várias Queixas",
+   "a": "Gilsons"
+  },
+  {
+   "k": "b697c7a6e",
+   "f": "Giveon  HEARTBREAK ANNIVERSARY (Karaoke Version).mp4",
+   "t": "Giveon HEARTBREAK ANNIVERSARY",
+   "a": ""
+  },
+  {
+   "k": "b9ec82857",
+   "f": "Giveon - HEARTBREAK ANNIVERSARY (Karaoke Version).mp4",
+   "t": "HEARTBREAK ANNIVERSARY",
+   "a": "Giveon"
+  },
+  {
+   "k": "b38a991b9",
+   "f": "Givēon  I CAN TELL (Karaoke Version).mp4",
+   "t": "Givēon I CAN TELL",
+   "a": ""
+  },
+  {
+   "k": "be9fb6e94",
+   "f": "Givēon  TWENTIES (Karaoke Version).mp4",
+   "t": "Givēon TWENTIES",
+   "a": ""
+  },
+  {
+   "k": "b5e055951",
+   "f": "Givēon - TWENTIES (Karaoke Version).mp4",
+   "t": "TWENTIES",
+   "a": "Givēon"
+  },
+  {
+   "k": "b3fe01532",
+   "f": "Grenade - Bruno Mars (Karaoke Songs With Lyrics - Original Key) (1).mp4",
+   "t": "Bruno Mars (1)",
+   "a": "Grenade"
+  },
+  {
+   "k": "b9d331785",
+   "f": "Grenade - Bruno Mars (Karaoke Songs With Lyrics - Original Key).mp4",
+   "t": "Bruno Mars",
+   "a": "Grenade"
+  },
+  {
+   "k": "b8f9b9542",
+   "f": "Halison Paixão  Viver É Só Isso Karaoke EA.mp4",
+   "t": "Halison Paixão Viver É Só Isso EA",
+   "a": ""
   },
   {
    "k": "b15598787",
@@ -50,16 +1094,436 @@
    "a": "Halison Paixão"
   },
   {
+   "k": "bf6501eef",
+   "f": "HAVERA SINAIS -YOLA ARAUJO.mp4",
+   "t": "HAVERA SINAIS -YOLA ARAUJO",
+   "a": ""
+  },
+  {
+   "k": "befd4cc7e",
+   "f": "Heartbreak Anniversary - Giveon (Lower Key - Piano Karaoke).mp4",
+   "t": "Giveon",
+   "a": "Heartbreak Anniversary"
+  },
+  {
+   "k": "b65f1b83d",
+   "f": "Heavy C   Mulher Perfeita Karaoke @IP_KARAOKE.mp4",
+   "t": "Heavy C Mulher Perfeita @IP_KARAOKE",
+   "a": ""
+  },
+  {
+   "k": "bce9bf6b6",
+   "f": "Heavy C  Pra Quê (Karaoke Versão Pagode).mp4",
+   "t": "Heavy C Pra Quê",
+   "a": ""
+  },
+  {
+   "k": "b9422e22a",
+   "f": "Hit them 2Pac Karaoke.mp4",
+   "t": "Hit them 2Pac",
+   "a": ""
+  },
+  {
+   "k": "b5efef0cc",
+   "f": "Hélia Sandra - Bungle Bang (Karaoke).mp4",
+   "t": "Bungle Bang",
+   "a": "Hélia Sandra"
+  },
+  {
+   "k": "bd396e4da",
+   "f": "I ll Be Missing You - Puff Daddy & Faith Evans & 112 _ Karaoke Version _ KaraFun.mp4",
+   "t": "Puff Daddy & Faith Evans & 112 Version _ KaraFun",
+   "a": "I ll Be Missing You"
+  },
+  {
+   "k": "b94865b9f",
+   "f": "I Look to You - Whitney Houston _ Karaoke Version _ KaraFun.mp4",
+   "t": "Whitney Houston Version _ KaraFun",
+   "a": "I Look to You"
+  },
+  {
+   "k": "bca046e40",
+   "f": "I Love You Baby  Karaoke _ Frank Sinatra.mp4",
+   "t": "I Love You Baby _ Frank Sinatra",
+   "a": ""
+  },
+  {
+   "k": "b1d4ea55b",
+   "f": "I SWEAR - All 4 One (HD Karaoke).mp4",
+   "t": "All 4 One",
+   "a": "I SWEAR"
+  },
+  {
+   "k": "b826bba4e",
+   "f": "I'll Be Missing You   Puff Daddy u0026 Faith Evans (Karaoke Version.mp4",
+   "t": "I'll Be Missing You Puff Daddy u0026 Faith Evans ( Version",
+   "a": ""
+  },
+  {
+   "k": "bc989813a",
+   "f": "IF IT AINT GOU-ALICIA KEYS.mp4",
+   "t": "IF IT AINT GOU-ALICIA KEYS",
+   "a": ""
+  },
+  {
+   "k": "b58c92d26",
+   "f": "Il Divo - Si tú me amas (Karaoke).mp4",
+   "t": "Si tú me amas",
+   "a": "Il Divo"
+  },
+  {
+   "k": "ba02ad7a4",
+   "f": "Imagine Dragons - Believer (Karaoke Version).mp4",
+   "t": "Believer",
+   "a": "Imagine Dragons"
+  },
+  {
+   "k": "b268a2300",
+   "f": "Indila - Dernière danse (Karaoke Version).mp4",
+   "t": "Dernière danse",
+   "a": "Indila"
+  },
+  {
+   "k": "b1d818407",
+   "f": "INIGUALAVEL PAIXAO-EMILIO SANTIAGO.mp4",
+   "t": "INIGUALAVEL PAIXAO-EMILIO SANTIAGO",
+   "a": ""
+  },
+  {
+   "k": "b808ebe62",
+   "f": "IRINA BARROS VIAJAR.mp4",
+   "t": "IRINA BARROS VIAJAR",
+   "a": ""
+  },
+  {
+   "k": "b5db7edf6",
+   "f": "It Must Have Been Love - Roxette | Karaoke Version | KaraFun.mp4",
+   "t": "Roxette | Version | KaraFun",
+   "a": "It Must Have Been Love"
+  },
+  {
+   "k": "b6712f989",
+   "f": "It's A Wrap by Mariah Carey Karaoke Version #rnbsoul #popsong.mp4",
+   "t": "It's A Wrap by Mariah Carey Version #rnbsoul #popsong",
+   "a": ""
+  },
+  {
    "k": "m05424",
    "f": "Ivan Alekxei - Mô Kota - KARAOKE.mp4",
    "t": "Mô Kota",
    "a": "Ivan Alekxei"
   },
   {
+   "k": "b3d8df816",
+   "f": "J Levy - Alô Baby Karaoke EA.mp4",
+   "t": "Alô Baby EA",
+   "a": "J Levy"
+  },
+  {
+   "k": "bfe58671f",
+   "f": "Jacinto Tchipa - Mamãe.mp4",
+   "t": "Mamãe",
+   "a": "Jacinto Tchipa"
+  },
+  {
+   "k": "b92ce1ac0",
+   "f": "Jardim proibido Karaoke (1).mp4",
+   "t": "Jardim proibido (1)",
+   "a": ""
+  },
+  {
+   "k": "bb96121bd",
+   "f": "Jardim proibido Karaoke.mp4",
+   "t": "Jardim proibido",
+   "a": ""
+  },
+  {
+   "k": "b29b9f65e",
+   "f": "Jason Mraz-93 Million Miles (Karaoke Version).mp4",
+   "t": "Jason Mraz-93 Million Miles",
+   "a": ""
+  },
+  {
+   "k": "b96eebb6f",
+   "f": "JINDEMBA.mp4",
+   "t": "JINDEMBA",
+   "a": ""
+  },
+  {
+   "k": "bf97633d0",
+   "f": "Jorge Vercilo   Final feliz Karaokê.mp4",
+   "t": "Jorge Vercilo Final feliz",
+   "a": ""
+  },
+  {
+   "k": "b3caa12b5",
+   "f": "José São Tomé - Faço Como feat. Anderson Mário (2022).mp4",
+   "t": "Faço Como feat. Anderson Mário (2022)",
+   "a": "José São Tomé"
+  },
+  {
+   "k": "b3daef3bd",
+   "f": "Juan Luis Guerra - Como Abeja Al Panal (Versión Karaoke).mp4",
+   "t": "Como Abeja Al Panal",
+   "a": "Juan Luis Guerra"
+  },
+  {
+   "k": "b5bb0be67",
+   "f": "Julios_karaoke Ivan Alekxei O emigrante Karaoke.mp4",
+   "t": "Julios_karaoke Ivan Alekxei O emigrante",
+   "a": ""
+  },
+  {
+   "k": "b79b10277",
+   "f": "Just an illusion (Imagination) KARAOKE.mp4",
+   "t": "Just an illusion (Imagination)",
+   "a": ""
+  },
+  {
+   "k": "b8a54bbd8",
+   "f": "Justino Handanga  Ene Akulu ( karaoke ).mp4",
+   "t": "Justino Handanga Ene Akulu",
+   "a": ""
+  },
+  {
+   "k": "be4a262d1",
+   "f": "Justino Handanga-Paulina(Karaoke).mp4",
+   "t": "Justino Handanga-Paulina",
+   "a": ""
+  },
+  {
+   "k": "badc6fc3b",
+   "f": "Justino HandangaPaulina(Karaoke).mp4",
+   "t": "Justino HandangaPaulina",
+   "a": ""
+  },
+  {
    "k": "b11a4227b",
    "f": "Kalibrados   Luanda karaoke.mp4",
    "t": "Kalibrados Luanda",
    "a": ""
+  },
+  {
+   "k": "b064fb647",
+   "f": "KARAMETADE  MORANGO DO NORDESTE ( KARAOKE ).mp4",
+   "t": "KARAMETADE MORANGO DO NORDESTE",
+   "a": ""
+  },
+  {
+   "k": "b3cb7c82e",
+   "f": "Karaoke - Adriana Mezzadri - Marcas de ayer.mp4",
+   "t": "Marcas de ayer",
+   "a": "Adriana Mezzadri"
+  },
+  {
+   "k": "b3117a3ce",
+   "f": "Karaoke - Por Amor Te Deixo Ir - Zezé di Camargo e Luciano.mp4",
+   "t": "Zezé di Camargo e Luciano",
+   "a": "Por Amor Te Deixo Ir"
+  },
+  {
+   "k": "b0dbbbf73",
+   "f": "Karaoke Belita  Artur Adriano AJ.mp4",
+   "t": "Belita Artur Adriano AJ",
+   "a": ""
+  },
+  {
+   "k": "be0696312",
+   "f": "Karaoke Fille du soleil - GUILOU.mp4",
+   "t": "GUILOU",
+   "a": "Fille du soleil"
+  },
+  {
+   "k": "bc1fa62e6",
+   "f": "Karaoke Gloria Groove A Tua Voz - higher.mp4",
+   "t": "higher",
+   "a": "Gloria Groove A Tua Voz"
+  },
+  {
+   "k": "b686f5f82",
+   "f": "Karaoke MEU VÍCIO  Telma Lee.mp4",
+   "t": "MEU VÍCIO Telma Lee",
+   "a": ""
+  },
+  {
+   "k": "ba4fe314c",
+   "f": "Karaoke MULHER DO ANO XD - Luísa Sonza _ Original Key (Cover).mp4",
+   "t": "Luísa Sonza _ Original Key (Cover)",
+   "a": "MULHER DO ANO XD"
+  },
+  {
+   "k": "b9e3a74d3",
+   "f": "Karaoké Fanny J  - Ancrée à ton port (Avec choeurs).mp4",
+   "t": "Ancrée à ton port (Avec choeurs)",
+   "a": "Karaoké Fanny J"
+  },
+  {
+   "k": "bb9c09d40",
+   "f": "Karaoké La bohème - Charles Aznavour _.mp4",
+   "t": "Charles Aznavour",
+   "a": "Karaoké La bohème"
+  },
+  {
+   "k": "b1a66ad22",
+   "f": "Karaoké 🎤 Amore - Fally Ipupa (1).mp4",
+   "t": "Fally Ipupa (1)",
+   "a": "Karaoké 🎤 Amore"
+  },
+  {
+   "k": "b89e83af9",
+   "f": "Karaoké 🎤 Amore - Fally Ipupa.mp4",
+   "t": "Fally Ipupa",
+   "a": "Karaoké 🎤 Amore"
+  },
+  {
+   "k": "b1a8cce77",
+   "f": "KARAOKÊ  VOLTA AMOR YOLA SEMEDO.mp4",
+   "t": "VOLTA AMOR YOLA SEMEDO",
+   "a": ""
+  },
+  {
+   "k": "b17547798",
+   "f": "Karaokê - Belo - Quem Será.mp4",
+   "t": "Quem Será",
+   "a": "Belo"
+  },
+  {
+   "k": "bc02f4a4f",
+   "f": "Karaokê - Belo - Viver Por Ela.mp4",
+   "t": "Viver Por Ela",
+   "a": "Belo"
+  },
+  {
+   "k": "b915ac565",
+   "f": "Karaokê - Cheia de Manias -  Raça Negra 🎤.mp4",
+   "t": "Raça Negra 🎤",
+   "a": "Cheia de Manias"
+  },
+  {
+   "k": "b211702bc",
+   "f": "Karaokê - Ferrugem - Eu Não Sou De Me Entregar.mp4",
+   "t": "Eu Não Sou De Me Entregar",
+   "a": "Ferrugem"
+  },
+  {
+   "k": "b7629fde8",
+   "f": "Karaokê - Ferrugem - Paciência.mp4",
+   "t": "Paciência",
+   "a": "Ferrugem"
+  },
+  {
+   "k": "bfbc27a79",
+   "f": "Karaokê - Grupo Malícia - Alguém Especial.mp4",
+   "t": "Alguém Especial",
+   "a": "Grupo Malícia"
+  },
+  {
+   "k": "b2ccb8a21",
+   "f": "Karaokê - Grupo Revelação - Nunca Mais.mp4",
+   "t": "Nunca Mais",
+   "a": "Grupo Revelação"
+  },
+  {
+   "k": "b60e5ba63",
+   "f": "Karaokê - Karametade - Nunca Vou Deixar Você  #PagodeAnos90 - Alysson Peña Karaokê (720p, h264, youtube).mp4",
+   "t": "Nunca Vou Deixar Você #PagodeAnos90",
+   "a": "Karametade"
+  },
+  {
+   "k": "b145a26da",
+   "f": "Karaokê - Ludmilla - Não É Por Maldade (part. Sorriso Maroto).mp4",
+   "t": "Não É Por Maldade (part. Sorriso Maroto)",
+   "a": "Ludmilla"
+  },
+  {
+   "k": "b876e955e",
+   "f": "Karaokê - LUDMILLA - Se Não Chorar com Pagode.mp4",
+   "t": "Se Não Chorar com Pagode",
+   "a": "LUDMILLA"
+  },
+  {
+   "k": "b4816cc94",
+   "f": "Karaokê - Ludmilla - Sintoma de Amor _ Depois do Amor _ Agenda.mp4",
+   "t": "Sintoma de Amor _ Depois do Amor _ Agenda",
+   "a": "Ludmilla"
+  },
+  {
+   "k": "b6c223db6",
+   "f": "Karaokê - Por amor te deixo ir - Zezé Di Camargo & Luciano 🎤.mp4",
+   "t": "Zezé Di Camargo & Luciano 🎤",
+   "a": "Por amor te deixo ir"
+  },
+  {
+   "k": "b7fdea15c",
+   "f": "Karaokê - Saber Quem Sou (Português-BR).mp4",
+   "t": "Saber Quem Sou (Português-BR)",
+   "a": ""
+  },
+  {
+   "k": "b32483a7a",
+   "f": "Karaokê - Seu Jorge - Quem Não Quer Sou Eu.mp4",
+   "t": "Quem Não Quer Sou Eu",
+   "a": "Seu Jorge"
+  },
+  {
+   "k": "be35da8d4",
+   "f": "Karaokê Cheia de Manias - Raça Negra (1).mp4",
+   "t": "Raça Negra (1)",
+   "a": "Cheia de Manias"
+  },
+  {
+   "k": "be4e30ec5",
+   "f": "Karaokê Cheia de Manias - Raça Negra.mp4",
+   "t": "Raça Negra",
+   "a": "Cheia de Manias"
+  },
+  {
+   "k": "b8c663159",
+   "f": "Karaokê Leonardo Alêm do Sol Alêm do Mar - karaokê🎤🎧SansaoVerissimo (480p, h264, youtube).mp4",
+   "t": "Leonardo Alêm do Sol Alêm do Mar 🎤🎧SansaoVerissimo (480p, h264, youtube)",
+   "a": ""
+  },
+  {
+   "k": "b5feaa4c3",
+   "f": "Karaokê Não Deixe O Samba Morrer - Alcione.mp4",
+   "t": "Alcione",
+   "a": "Não Deixe O Samba Morrer"
+  },
+  {
+   "k": "bfaf3db31",
+   "f": "Karina Santos - Que moço é esse (Karaoke).mp4",
+   "t": "Que moço é esse",
+   "a": "Karina Santos"
+  },
+  {
+   "k": "b5193ad1f",
+   "f": "KELLY KEY - ANJO ( KARAOKE ).mp4",
+   "t": "ANJO",
+   "a": "KELLY KEY"
+  },
+  {
+   "k": "b9d4d2f39",
+   "f": "Killing me softly karaoke Sinatra (1).mp4",
+   "t": "Killing me softly Sinatra (1)",
+   "a": ""
+  },
+  {
+   "k": "bc765c49f",
+   "f": "Killing me softly karaoke Sinatra.mp4",
+   "t": "Killing me softly Sinatra",
+   "a": ""
+  },
+  {
+   "k": "b34386a33",
+   "f": "KIVIDA.mp4",
+   "t": "KIVIDA",
+   "a": ""
+  },
+  {
+   "k": "b583c6728",
+   "f": "KLB - ESTOU EM SUAS MÃOS ( KARAOKE ).mp4",
+   "t": "ESTOU EM SUAS MÃOS",
+   "a": "KLB"
   },
   {
    "k": "bdc8b0270",
@@ -74,10 +1538,466 @@
    "a": "Kueno Aionda"
   },
   {
+   "k": "b3c56a458",
+   "f": "KWAK  Kontinué (Karaoké_KaraZouk).mp4",
+   "t": "KWAK Kontinué",
+   "a": ""
+  },
+  {
+   "k": "b2cac28da",
+   "f": "Kyaku Kiadaff - Reticencias Karaoke (1).mp4",
+   "t": "Reticencias (1)",
+   "a": "Kyaku Kiadaff"
+  },
+  {
+   "k": "b40aa7781",
+   "f": "Kyaku Kiadaff - Reticencias Karaoke.mp4",
+   "t": "Reticencias",
+   "a": "Kyaku Kiadaff"
+  },
+  {
+   "k": "bca1cb93d",
+   "f": "kyaku kyadaf  Kilamba karaoke (by DJ Vox 22).mp4",
+   "t": "kyaku kyadaf Kilamba (by DJ Vox 22)",
+   "a": ""
+  },
+  {
+   "k": "b6bde4af8",
+   "f": "Kyaku Kydaff  Não sou de ferro Karaoke @IP_KARAOKE.mp4",
+   "t": "Kyaku Kydaff Não sou de ferro @IP_KARAOKE",
+   "a": ""
+  },
+  {
+   "k": "bd30f8dd1",
+   "f": "La bohème - Charles AZNAVOUR (Karaoké Piano Français) #karaoke.mp4",
+   "t": "Charles AZNAVOUR #",
+   "a": "La bohème"
+  },
+  {
+   "k": "b8b9f9059",
+   "f": "LADY - Kenny Rogers (HD Karaoke).mp4",
+   "t": "Kenny Rogers",
+   "a": "LADY"
+  },
+  {
+   "k": "b899557d6",
+   "f": "Lady Gaga - I'll Never Love Again (Karaoke Version).mp4",
+   "t": "I'll Never Love Again",
+   "a": "Lady Gaga"
+  },
+  {
+   "k": "bc2235f48",
+   "f": "LADY GAGA- Peso Pluma - KARAOKE (MEJOR VERSIÓN).mp4",
+   "t": "LADY GAGA- Peso Pluma (MEJOR VERSIÓN)",
+   "a": ""
+  },
+  {
+   "k": "bd41df389",
+   "f": "Lana Del Rey - Video Games (Karaoke Version).mp4",
+   "t": "Video Games",
+   "a": "Lana Del Rey"
+  },
+  {
+   "k": "b8420d711",
+   "f": "Landrick feat Lonny Johnson-Meu amor(Karaoke) (1).mp4",
+   "t": "Landrick feat Lonny Johnson-Meu amor (1)",
+   "a": ""
+  },
+  {
+   "k": "b7c88b1c8",
+   "f": "Landrick feat Lonny Johnson-Meu amor(Karaoke).mp4",
+   "t": "Landrick feat Lonny Johnson-Meu amor",
+   "a": ""
+  },
+  {
+   "k": "bf40f730b",
+   "f": "Landrick Tou Te Amar Karaoke (IP KARAOKE).mp4",
+   "t": "Landrick Tou Te Amar",
+   "a": ""
+  },
+  {
+   "k": "b114dcc3d",
+   "f": "Laura Pausini - Viveme (Versión Karaoke).mp4",
+   "t": "Viveme",
+   "a": "Laura Pausini"
+  },
+  {
+   "k": "b5b0b10af",
+   "f": "Leandro & Leonardo Temporal de amor Karaokê.mp4",
+   "t": "Leandro & Leonardo Temporal de amor",
+   "a": ""
+  },
+  {
+   "k": "b8e7d862d",
+   "f": "LEANDRO E LEONARDO - FESTA DE RODEIO ( KARAOKE ).mp4",
+   "t": "FESTA DE RODEIO",
+   "a": "LEANDRO E LEONARDO"
+  },
+  {
+   "k": "b07b13777",
+   "f": "LEANDRO E LEONARDO - PENSE EM MIM ( KARAOKE ).mp4",
+   "t": "PENSE EM MIM",
+   "a": "LEANDRO E LEONARDO"
+  },
+  {
+   "k": "bc982388c",
+   "f": "Leave de door open Bruno Mars.mp4",
+   "t": "Leave de door open Bruno Mars",
+   "a": ""
+  },
+  {
+   "k": "b417dcf36",
+   "f": "LEILA.mp4",
+   "t": "LEILA",
+   "a": ""
+  },
+  {
+   "k": "b190de969",
+   "f": "LEONARDO - QUERO ACENDER TEU FOGO ( KARAOKÊ ).mp4",
+   "t": "QUERO ACENDER TEU FOGO",
+   "a": "LEONARDO"
+  },
+  {
+   "k": "b2db5a27c",
+   "f": "Leoni Torres - Toda Una Vida (Karaoke).mp4",
+   "t": "Toda Una Vida",
+   "a": "Leoni Torres"
+  },
+  {
+   "k": "b27749bec",
+   "f": "LEVI.mp4",
+   "t": "LEVI",
+   "a": ""
+  },
+  {
+   "k": "be6d2925a",
+   "f": "lewis capaldi sameone you loved.mp4",
+   "t": "lewis capaldi sameone you loved",
+   "a": ""
+  },
+  {
+   "k": "b1fbe56e2",
+   "f": "Lindomar Castilho - Camas separadas - Karaokê - Clubinho do Karaokê (360p, h264, youtube).mp4",
+   "t": "Camas separadas",
+   "a": "Lindomar Castilho"
+  },
+  {
+   "k": "b1a9c386a",
+   "f": "Lindomar Castilho - Camas separadas - Karaokê - Clubinho do Karaokê (480p, h264, youtube).mp4",
+   "t": "Camas separadas",
+   "a": "Lindomar Castilho"
+  },
+  {
+   "k": "be4a50ec3",
+   "f": "Lionel Richie - Lady - Karaoke Version from Zoom Karaoke (1).mp4",
+   "t": "Lady Version from Zoom (1)",
+   "a": "Lionel Richie"
+  },
+  {
+   "k": "bdbd83ef5",
+   "f": "Lionel Richie - Lady - Karaoke Version from Zoom Karaoke.mp4",
+   "t": "Lady Version from Zoom",
+   "a": "Lionel Richie"
+  },
+  {
+   "k": "bc509aba2",
+   "f": "Lose Control - Teddy Swims _ Karaoke Version _ KaraFun.mp4",
+   "t": "Teddy Swims Version _ KaraFun",
+   "a": "Lose Control"
+  },
+  {
+   "k": "ba422658f",
+   "f": "Louis Armstrong - What A Wonderful World (Karaoke Version).mp4",
+   "t": "What A Wonderful World",
+   "a": "Louis Armstrong"
+  },
+  {
+   "k": "b120c0dea",
+   "f": "Love On Top - Beyoncé Karaoke 【No Guide Melody】 Instrumental.mp4",
+   "t": "Beyoncé 【No Guide Melody】",
+   "a": "Love On Top"
+  },
+  {
+   "k": "b28a66e70",
+   "f": "Love The Way You Lie   Eminem u0026 Rihanna   Karaoke Version   KaraFu.mp4",
+   "t": "Love The Way You Lie Eminem u0026 Rihanna Version KaraFu",
+   "a": ""
+  },
+  {
+   "k": "b789a4ee0",
+   "f": "Luciano Pavarotti - O Sole Mio Karaoke.mp4",
+   "t": "O Sole Mio",
+   "a": "Luciano Pavarotti"
+  },
+  {
+   "k": "b91cfbf27",
+   "f": "Ludmilla feat. Caio Luccas - Saudade da Gente - Karaoke Playback Instrumental.mp4",
+   "t": "Saudade da Gente",
+   "a": "Ludmilla feat. Caio Luccas"
+  },
+  {
+   "k": "b767b2e11",
+   "f": "LUIS PEROSO-MAMA MELO-CONTO.mp4",
+   "t": "LUIS PEROSO-MAMA MELO-CONTO",
+   "a": ""
+  },
+  {
+   "k": "b369b334c",
+   "f": "Lura   Nha Vida.mp4",
+   "t": "Lura Nha Vida",
+   "a": ""
+  },
+  {
+   "k": "ba5d417ee",
+   "f": "LYRICS ).mp4",
+   "t": ")",
+   "a": ""
+  },
+  {
+   "k": "bbb6937b6",
+   "f": "M'cria Ser Poeta - Paulinho Vieira (Karaoke).mp4",
+   "t": "Paulinho Vieira",
+   "a": "M'cria Ser Poeta"
+  },
+  {
+   "k": "b3a3104f9",
+   "f": "Major  Why I Love You  Karaoke Version from Zoom Karaoke.mp4",
+   "t": "Major Why I Love You Version from Zoom",
+   "a": ""
+  },
+  {
+   "k": "b1afbf560",
+   "f": "Major - Why I Love You - Karaoke Version from Zoom Karaoke.mp4",
+   "t": "Why I Love You Version from Zoom",
+   "a": "Major"
+  },
+  {
+   "k": "b51a795ac",
+   "f": "Mamborrô  Quarentona (Karaokê).mp4",
+   "t": "Mamborrô Quarentona",
+   "a": ""
+  },
+  {
+   "k": "bd10b4705",
+   "f": "Man Down (Album Version) - Rihanna _ Karaoke Version _ KaraFun.mp4",
+   "t": "Rihanna Version _ KaraFun",
+   "a": "Man Down (Album Version)"
+  },
+  {
+   "k": "b2bcc9c1a",
+   "f": "Mano chaba  regra do jogo ( Karaokê ).mp4",
+   "t": "Mano chaba regra do jogo",
+   "a": ""
+  },
+  {
+   "k": "bf4f7ce0a",
+   "f": "Mano chaba - Atrás do ouro ( karaokê 🎤)  Feat. Andersom Mario (1).mp4",
+   "t": "Atrás do ouro Feat. Andersom Mario (1)",
+   "a": "Mano chaba"
+  },
+  {
+   "k": "b32dd151c",
+   "f": "Mano chaba - Atrás do ouro ( karaokê 🎤)  Feat. Andersom Mario.mp4",
+   "t": "Atrás do ouro Feat. Andersom Mario",
+   "a": "Mano chaba"
+  },
+  {
+   "k": "b2d6757f3",
+   "f": "Mano Chaba Feat Deezy - Regra Do Jogo Karaoke EA avi.mp4",
+   "t": "Regra Do Jogo EA avi",
+   "a": "Mano Chaba Feat Deezy"
+  },
+  {
+   "k": "b4aa668ba",
+   "f": "Manuel Turizo (La Reina Del Flow) - Ser Un Cantante (Versión Karaoke).mp4",
+   "t": "Ser Un Cantante",
+   "a": "Manuel Turizo (La Reina Del Flow)"
+  },
+  {
+   "k": "be41f3449",
+   "f": "MAR AZUL  Paulo Flores ft. Yola Semedo  Karaoke.mp4",
+   "t": "MAR AZUL Paulo Flores ft. Yola Semedo",
+   "a": ""
+  },
+  {
+   "k": "b4598682d",
+   "f": "Mario - Let Me Love You (Karaoke Version).mp4",
+   "t": "Let Me Love You",
+   "a": "Mario"
+  },
+  {
+   "k": "bde291b94",
+   "f": "Marvin Gaye - Sexual Healing (Karaoke Version).mp4",
+   "t": "Sexual Healing",
+   "a": "Marvin Gaye"
+  },
+  {
+   "k": "b8df3b687",
+   "f": "Marília Mendonça De quem é a culpa Karaokê.mp4",
+   "t": "Marília Mendonça De quem é a culpa",
+   "a": ""
+  },
+  {
+   "k": "b9ec7f0fb",
+   "f": "Matias Damasio  Magui Karaoke.mp4",
+   "t": "Matias Damasio Magui",
+   "a": ""
+  },
+  {
+   "k": "b699df684",
+   "f": "Matias damasio -  Loucos ( Karaokê 🎤) (Feat. Héber Marques).mp4",
+   "t": "Loucos (Feat. Héber Marques)",
+   "a": "Matias damasio"
+  },
+  {
    "k": "m07635",
    "f": "Matias Damasio Amanhã Karaoke.mp4",
    "t": "Amanhã",
    "a": "Matias Damásio"
+  },
+  {
+   "k": "bd07a5017",
+   "f": "Matias Damsio  A outra ( Karaoke ).mp4",
+   "t": "Matias Damsio A outra",
+   "a": ""
+  },
+  {
+   "k": "b80db7714",
+   "f": "Matias Damásio  Papa (Karaoke).mp4",
+   "t": "Matias Damásio Papa",
+   "a": ""
+  },
+  {
+   "k": "bd910e932",
+   "f": "Matias Damásio  Você Não Acreditou (Karaoke).mp4",
+   "t": "Matias Damásio Você Não Acreditou",
+   "a": ""
+  },
+  {
+   "k": "b7072e859",
+   "f": "Matias Damásio - Você Não Acreditou (Karaoke).mp4",
+   "t": "Você Não Acreditou",
+   "a": "Matias Damásio"
+  },
+  {
+   "k": "bc6cdce6b",
+   "f": "Matias Damásio feat Heavy CEvita Problemas(Karaoke).mp4",
+   "t": "Matias Damásio feat Heavy CEvita Problemas",
+   "a": ""
+  },
+  {
+   "k": "b3b8aa737",
+   "f": "matué-é sal Karaoke.mp4",
+   "t": "matué-é sal",
+   "a": ""
+  },
+  {
+   "k": "bca516d2f",
+   "f": "Maya Cool  Dia D (Karaoke).mp4",
+   "t": "Maya Cool Dia D",
+   "a": ""
+  },
+  {
+   "k": "b958a8b30",
+   "f": "MAYDEY-FALLY.mp4",
+   "t": "MAYDEY-FALLY",
+   "a": ""
+  },
+  {
+   "k": "ba2ab5b1f",
+   "f": "MC GUI - SONHAR ( KARAOKE ).mp4",
+   "t": "SONHAR",
+   "a": "MC GUI"
+  },
+  {
+   "k": "bb65b0a1c",
+   "f": "Me and Mrs. Jones - Billy Paul | Karaoke Version | KaraFun (1).mp4",
+   "t": "Billy Paul | Version | KaraFun (1)",
+   "a": "Me and Mrs. Jones"
+  },
+  {
+   "k": "beab719d1",
+   "f": "Me and Mrs. Jones - Billy Paul | Karaoke Version | KaraFun.mp4",
+   "t": "Billy Paul | Version | KaraFun",
+   "a": "Me and Mrs. Jones"
+  },
+  {
+   "k": "bda3c49ad",
+   "f": "Me devolve o meu pilão (Os Tunezas ) Offlcial.mp4",
+   "t": "Me devolve o meu pilão (Os Tunezas ) Offlcial",
+   "a": ""
+  },
+  {
+   "k": "b2c00cddd",
+   "f": "MELIM   MEU ABRIGO   KARAOKE (1).mp4",
+   "t": "MELIM MEU ABRIGO (1)",
+   "a": ""
+  },
+  {
+   "k": "bdf899a0d",
+   "f": "MELIM   MEU ABRIGO   KARAOKE.mp4",
+   "t": "MELIM MEU ABRIGO",
+   "a": ""
+  },
+  {
+   "k": "bf28dfb84",
+   "f": "Menfer Júnior feat. Kyaku Kyadaff - Não espere amanhecer (Karaoke).mp4",
+   "t": "Não espere amanhecer",
+   "a": "Menfer Júnior feat. Kyaku Kyadaff"
+  },
+  {
+   "k": "b6f802b04",
+   "f": "Meu Violão e o Nosso Cachorro - Simone e Simara (Karaokê).mp4",
+   "t": "Simone e Simara",
+   "a": "Meu Violão e o Nosso Cachorro"
+  },
+  {
+   "k": "bad12d226",
+   "f": "Michael Bolton  How Am I Supposed To Live Without You (Karaoke Version).mp4",
+   "t": "Michael Bolton How Am I Supposed To Live Without You",
+   "a": ""
+  },
+  {
+   "k": "b59d73640",
+   "f": "Miley Cyrus - Adore You (Karaoke Version).mp4",
+   "t": "Adore You",
+   "a": "Miley Cyrus"
+  },
+  {
+   "k": "b3afdc34c",
+   "f": "Minha Terra ( Versão Karaoke)  Ruy Mingas.mp4",
+   "t": "Minha Terra Ruy Mingas",
+   "a": ""
+  },
+  {
+   "k": "b6e0aeb3d",
+   "f": "Morena - Luan Santana (Karaokê Version).mp4",
+   "t": "Luan Santana",
+   "a": "Morena"
+  },
+  {
+   "k": "b2fc9d018",
+   "f": "MULHER GOVERNANTA  (karaoke homenagem).mp4",
+   "t": "MULHER GOVERNANTA",
+   "a": ""
+  },
+  {
+   "k": "b6a83c592",
+   "f": "Muxima uamié  Helvio _ karaoke.mp4",
+   "t": "Muxima uamié Helvio",
+   "a": ""
+  },
+  {
+   "k": "b4fb5d23b",
+   "f": "MY LOVE - Westlife (HD Karaoke).mp4",
+   "t": "Westlife",
+   "a": "MY LOVE"
+  },
+  {
+   "k": "b06335d8f",
+   "f": "Música Karaoke Gospel Bruna Karla   Que Bom Que Você Chegou.mp4",
+   "t": "Música Gospel Bruna Karla Que Bom Que Você Chegou",
+   "a": ""
   },
   {
    "k": "b5352fd9f",
@@ -86,10 +2006,40 @@
    "a": "Na Buton De Roseirinha"
   },
   {
+   "k": "b999ce475",
+   "f": "NAO SOU DE FERRO KYAKU.mp4",
+   "t": "NAO SOU DE FERRO KYAKU",
+   "a": ""
+  },
+  {
+   "k": "b53c2b983",
+   "f": "Nelly Furtado ft. Timbaland - Promiscuous (Karaoke Version).mp4",
+   "t": "Promiscuous",
+   "a": "Nelly Furtado ft. Timbaland"
+  },
+  {
+   "k": "ba27a3d6e",
+   "f": "NELSON NED - DOMINGO A TARDE ( KARAOKÊ ).mp4",
+   "t": "DOMINGO A TARDE",
+   "a": "NELSON NED"
+  },
+  {
+   "k": "bd55c34e6",
+   "f": "Nga - Deus É Pra Todos (Letra)(HD).mp4",
+   "t": "Deus É Pra Todos (Letra)(HD)",
+   "a": "Nga"
+  },
+  {
    "k": "b8e40e9b4",
    "f": "Nilton G - Poema de Amor ( Karaoke BY Nazri ).mp4",
    "t": "Poema de Amor",
    "a": "Nilton G"
+  },
+  {
+   "k": "b5bbeb006",
+   "f": "Ninguém Caminha Só PÉROLA KARAOKE.mp4",
+   "t": "Ninguém Caminha Só PÉROLA",
+   "a": ""
   },
   {
    "k": "bd2ba4960",
@@ -98,10 +2048,196 @@
    "a": "No Love Allowed"
   },
   {
+   "k": "b7f5b9d75",
+   "f": "nossa primeira vez heav c.mp4",
+   "t": "nossa primeira vez heav c",
+   "a": ""
+  },
+  {
+   "k": "b5ea5e978",
+   "f": "Nosso Primeiro Beijo - Gloria Groove (Karaokê Version).mp4",
+   "t": "Gloria Groove",
+   "a": "Nosso Primeiro Beijo"
+  },
+  {
+   "k": "b33e6fd89",
+   "f": "Não Deixe o Samba Morrer - Alcione - Karaokê.mp4",
+   "t": "Alcione",
+   "a": "Não Deixe o Samba Morrer"
+  },
+  {
+   "k": "bac7e6490",
+   "f": "Obrigado, DEUS (Playback) CRISTO VIVE, Jovem Italo, Italo.mp4",
+   "t": "Obrigado, DEUS ( ) CRISTO VIVE, Jovem Italo, Italo",
+   "a": ""
+  },
+  {
+   "k": "bc9ad34ee",
+   "f": "Odair José Eu vou tirar você desse lugar Karaokê.mp4",
+   "t": "Odair José Eu vou tirar você desse lugar",
+   "a": ""
+  },
+  {
+   "k": "b5fbc766c",
+   "f": "Oh Pai - Puto Português KARAOKE.mp4",
+   "t": "Puto Português",
+   "a": "Oh Pai"
+  },
+  {
+   "k": "b8fc2ca64",
+   "f": "Omah Lay - Reason _ Karaoke Lyrics _ McPsalmy.mp4",
+   "t": "Reason _ McPsalmy",
+   "a": "Omah Lay"
+  },
+  {
+   "k": "b0fd189ad",
+   "f": "oracao dela button.mp4",
+   "t": "oracao dela button",
+   "a": ""
+  },
+  {
+   "k": "ba397f2fc",
+   "f": "Oraçao do Amor- Ariane (Piano Karaokê).mp4",
+   "t": "Oraçao do Amor- Ariane",
+   "a": ""
+  },
+  {
+   "k": "b70b5be03",
+   "f": "Otis Redding   My Girl KARAOKE VERSION (1).mp4",
+   "t": "Otis Redding My Girl VERSION (1)",
+   "a": ""
+  },
+  {
+   "k": "b698ad7cd",
+   "f": "Otis Redding   My Girl KARAOKE VERSION (2).mp4",
+   "t": "Otis Redding My Girl VERSION (2)",
+   "a": ""
+  },
+  {
+   "k": "b5b4dbfee",
+   "f": "Otis Redding   My Girl KARAOKE VERSION.mp4",
+   "t": "Otis Redding My Girl VERSION",
+   "a": ""
+  },
+  {
+   "k": "b9a518942",
+   "f": "Outra Vez  Anna Joyce Karaoke.mp4",
+   "t": "Outra Vez Anna Joyce",
+   "a": ""
+  },
+  {
+   "k": "bdc7658cc",
+   "f": "outra vez anna joyce.mp4",
+   "t": "outra vez anna joyce",
+   "a": ""
+  },
+  {
+   "k": "b70f079c7",
+   "f": "P do Pecado - Karaokê - Grupo Menos É Mais, Simone Mendes (Karaokê).mp4",
+   "t": "Grupo Menos É Mais, Simone Mendes",
+   "a": "P do Pecado"
+  },
+  {
+   "k": "b25b115ba",
+   "f": "Parabéns Pra Você - Atchim e Espirro.mp4",
+   "t": "Atchim e Espirro",
+   "a": "Parabéns Pra Você"
+  },
+  {
+   "k": "b2fa41369",
+   "f": "Parte a Coluna  Filho do Zua feat Tsunami  Noite Dia (karaoke).mp4",
+   "t": "Parte a Coluna Filho do Zua feat Tsunami Noite Dia",
+   "a": ""
+  },
+  {
+   "k": "b686884df",
+   "f": "PARTE A COLUNA.mp4",
+   "t": "PARTE A COLUNA",
+   "a": ""
+  },
+  {
+   "k": "b59f62fc8",
+   "f": "Patricia Faria falta de ti eu sinto  karaoke.mp4",
+   "t": "Patricia Faria falta de ti eu sinto",
+   "a": ""
+  },
+  {
+   "k": "bd0fcbbb5",
+   "f": "PAULO FLORES  ESTRADA PRINCIPAL KARAOKE.mp4",
+   "t": "PAULO FLORES ESTRADA PRINCIPAL",
+   "a": ""
+  },
+  {
+   "k": "b2d409086",
+   "f": "PAULO FLORES  GEPE (Karaoke).mp4",
+   "t": "PAULO FLORES GEPE",
+   "a": ""
+  },
+  {
+   "k": "b65725143",
+   "f": "Paulo Flores - A carta(Querida mãe) (Karaoke).mp4",
+   "t": "A carta(Querida mãe)",
+   "a": "Paulo Flores"
+  },
+  {
    "k": "m11280",
    "f": "PERDOA - YOLA SEMEDO KARAOKE.mp4",
    "t": "Perdoa",
    "a": "Yola Semedo"
+  },
+  {
+   "k": "b8a80b65f",
+   "f": "Photograph - Ed Sheeran _ Karaoke Version _ KaraFun.mp4",
+   "t": "Ed Sheeran Version _ KaraFun",
+   "a": "Photograph"
+  },
+  {
+   "k": "bc4827367",
+   "f": "Por ti seré - Il Divo - Karaoke.mp4",
+   "t": "Il Divo",
+   "a": "Por ti seré"
+  },
+  {
+   "k": "b9f1821d8",
+   "f": "Post Malone & Swae Lee - Sunflower (Karaoke Version).mp4",
+   "t": "Sunflower",
+   "a": "Post Malone & Swae Lee"
+  },
+  {
+   "k": "b59328717",
+   "f": "PRA SEMPRE-EDMAZIA.mp4",
+   "t": "PRA SEMPRE-EDMAZIA",
+   "a": ""
+  },
+  {
+   "k": "bf3df7fc7",
+   "f": "PRIMEIRO BEIJO-GLORIA GROOVE.mp4",
+   "t": "PRIMEIRO BEIJO-GLORIA GROOVE",
+   "a": ""
+  },
+  {
+   "k": "bb35726ac",
+   "f": "Proposta - Gilsons(karaoke_instrumental).mp4",
+   "t": "Gilsons",
+   "a": "Proposta"
+  },
+  {
+   "k": "b25a8f183",
+   "f": "PSquare - Shekini  Karaoke Version (instrumental + paroles) - Africa Karaoke (1080p, h264, youtube).mp4",
+   "t": "Shekini Version ( + paroles)",
+   "a": "PSquare"
+  },
+  {
+   "k": "b19cfb39f",
+   "f": "Puff Daddy feat Faith Evans and 112  Ill Be Missing You  Karaoke Version from Zoom Karaoke.mp4",
+   "t": "Puff Daddy feat Faith Evans and 112 Ill Be Missing You Version from Zoom",
+   "a": ""
+  },
+  {
+   "k": "b51f9245b",
+   "f": "Puff Daddy feat Faith Evans and 112 - I'll Be Missing You - Karaoke Version from Zoom Karaoke - Zoom Karaoke Official (360p, h264, youtube).mp4",
+   "t": "I'll Be Missing You Version from Zoom",
+   "a": "Puff Daddy feat Faith Evans and 112"
   },
   {
    "k": "b400fed67",
@@ -110,10 +2246,646 @@
    "a": ""
   },
   {
+   "k": "b2547bd12",
+   "f": "Puto Portugues  Homem de Sorte Karaoke.mp4",
+   "t": "Puto Portugues Homem de Sorte",
+   "a": ""
+  },
+  {
    "k": "b8ad4db2f",
    "f": "Puto Portugues - Casa da Sogra (KARAOKE) (1).mp4",
    "t": "Casa da Sogra (1)",
    "a": "Puto Portugues"
+  },
+  {
+   "k": "b8ea08175",
+   "f": "Puto Português - Deusa Grega (Karaoke).mp4",
+   "t": "Deusa Grega",
+   "a": "Puto Português"
+  },
+  {
+   "k": "b663472db",
+   "f": "PÉRICLES   MELHOR EU IR.mp4",
+   "t": "PÉRICLES MELHOR EU IR",
+   "a": ""
+  },
+  {
+   "k": "bb5f842b4",
+   "f": "PÉRICLES - ATÉ QUE DUROU ( KARAOKÊ ).mp4",
+   "t": "ATÉ QUE DUROU",
+   "a": "PÉRICLES"
+  },
+  {
+   "k": "b3cef3227",
+   "f": "Queen - We Are The Champions (Karaoke Version).mp4",
+   "t": "We Are The Champions",
+   "a": "Queen"
+  },
+  {
+   "k": "b69ec413e",
+   "f": "Quero Você do Jeito que Quiser - Marilia Mendonça e Maiara e Maraísa (Karaokê Version).mp4",
+   "t": "Marilia Mendonça e Maiara e Maraísa",
+   "a": "Quero Você do Jeito que Quiser"
+  },
+  {
+   "k": "bd59cb7f6",
+   "f": "R Kelly Slow Wind karaoke.mp4",
+   "t": "R Kelly Slow Wind",
+   "a": ""
+  },
+  {
+   "k": "b74f10abd",
+   "f": "R.E.M  Losing My Religion (Karaoke Version).mp4",
+   "t": "R.E.M Losing My Religion",
+   "a": ""
+  },
+  {
+   "k": "b86986008",
+   "f": "RAFFA TORRES  CASAIS TROCADOS (Letra).mp4",
+   "t": "RAFFA TORRES CASAIS TROCADOS (Letra)",
+   "a": ""
+  },
+  {
+   "k": "be3956f30",
+   "f": "Rag'n'Bone Man - Human (Karaoke Version).mp4",
+   "t": "Human",
+   "a": "Rag'n'Bone Man"
+  },
+  {
+   "k": "b8e54c60e",
+   "f": "Rain (Karaoke) - SWV - FunnyPrime (480p, h264, youtube).mp4",
+   "t": "SWV",
+   "a": "Rain"
+  },
+  {
+   "k": "bcd7f23e8",
+   "f": "Ray Charles - Hit The Road Jack (Karaoke Version).mp4",
+   "t": "Hit The Road Jack",
+   "a": "Ray Charles"
+  },
+  {
+   "k": "bec62d8c9",
+   "f": "Razão d`nha vida-Suzana Lubrano(Karaoke).mp4",
+   "t": "Razão d`nha vida-Suzana Lubrano",
+   "a": ""
+  },
+  {
+   "k": "b5e40e28a",
+   "f": "Raça Negra Perdoa Karaokê.mp4",
+   "t": "Raça Negra Perdoa",
+   "a": ""
+  },
+  {
+   "k": "bf023e4dc",
+   "f": "Raça Negra Vida Cigana Karaoke - Clubinho do Karaokê (480p, h264, youtube).mp4",
+   "t": "Clubinho do (480p, h264, youtube)",
+   "a": "Raça Negra Vida Cigana"
+  },
+  {
+   "k": "bca0737f9",
+   "f": "READ DESCRIPTION - Matias Damasio Alma Gemea KARAOKE ANGOLANO.mp4",
+   "t": "Matias Damasio Alma Gemea ANGOLANO",
+   "a": "READ DESCRIPTION"
+  },
+  {
+   "k": "b3c3d4634",
+   "f": "Revelação  Tá escrito (Karaokê).mp4",
+   "t": "Revelação Tá escrito",
+   "a": ""
+  },
+  {
+   "k": "bc9c870ce",
+   "f": "RezervamSuzanna Lubrano(Karaoke).mp4",
+   "t": "RezervamSuzanna Lubrano",
+   "a": ""
+  },
+  {
+   "k": "b5fd650af",
+   "f": "Rick e Renner Ela é demais Karaokê.mp4",
+   "t": "Rick e Renner Ela é demais",
+   "a": ""
+  },
+  {
+   "k": "b58a103c2",
+   "f": "Rihanna - Love on the brain - Best Karaoke with backing vocals -.mp4",
+   "t": "Love on the brain",
+   "a": "Rihanna"
+  },
+  {
+   "k": "b6be879d1",
+   "f": "Rihanna - Russian Roulette (Karaoke Version).mp4",
+   "t": "Russian Roulette",
+   "a": "Rihanna"
+  },
+  {
+   "k": "b3f78f9ee",
+   "f": "Robbie Williams - Advertising Space - Karaoke Version from Zoom Karaoke.mp4",
+   "t": "Advertising Space Version from Zoom",
+   "a": "Robbie Williams"
+  },
+  {
+   "k": "b871cc889",
+   "f": "Robertinho  Desespero (Karaoke).mp4",
+   "t": "Robertinho Desespero",
+   "a": ""
+  },
+  {
+   "k": "b9ade95d5",
+   "f": "ROBERTO CARLOS - A VOLTA ( KARAOKE ).mp4",
+   "t": "A VOLTA",
+   "a": "ROBERTO CARLOS"
+  },
+  {
+   "k": "be843f83b",
+   "f": "Roberto Carlos - Cama Y Mesa (Versión Karaoke).mp4",
+   "t": "Cama Y Mesa",
+   "a": "Roberto Carlos"
+  },
+  {
+   "k": "b66db9495",
+   "f": "Roberto Carlos - Fera ferida - Karaokê.mp4",
+   "t": "Fera ferida",
+   "a": "Roberto Carlos"
+  },
+  {
+   "k": "b9a39fde8",
+   "f": "ROBERTO CARLOS - O AMOR É MAIS ( KARAOKE ).mp4",
+   "t": "O AMOR É MAIS",
+   "a": "ROBERTO CARLOS"
+  },
+  {
+   "k": "bf86a47b8",
+   "f": "ROUPA NOVA - VOLTA PRA MIM ( KARAOKE ) (1).mp4",
+   "t": "VOLTA PRA MIM (1)",
+   "a": "ROUPA NOVA"
+  },
+  {
+   "k": "b2dfcb621",
+   "f": "Rui Orlando - Com Quem Será ft. Edmazia Mayembe _🔴KARAOKE.mp4",
+   "t": "Com Quem Será ft. Edmazia Mayembe _🔴",
+   "a": "Rui Orlando"
+  },
+  {
+   "k": "b0d3029b7",
+   "f": "Rui Veloso   A Paixão Karaoke.mp4",
+   "t": "Rui Veloso A Paixão",
+   "a": ""
+  },
+  {
+   "k": "ba40c24d4",
+   "f": "RUSH-AYRA STAR karaoke.mp4",
+   "t": "RUSH-AYRA STAR",
+   "a": ""
+  },
+  {
+   "k": "b10844bf8",
+   "f": "SAFADEZA-ANA JOYCE.mp4",
+   "t": "SAFADEZA-ANA JOYCE",
+   "a": ""
+  },
+  {
+   "k": "b345416c5",
+   "f": "SAID I LOVED YOU BUT I LIED - Michael Bolton (HD Karaoke).mp4",
+   "t": "Michael Bolton",
+   "a": "SAID I LOVED YOU BUT I LIED"
+  },
+  {
+   "k": "b53f7b56b",
+   "f": "Sam Smith - Pray (Karaoke Version).mp4",
+   "t": "Pray",
+   "a": "Sam Smith"
+  },
+  {
+   "k": "b05a82775",
+   "f": "Samba-Okê - Chico da Silva - Pandeiro É Meu Nome - Karaokê.mp4",
+   "t": "Chico da Silva",
+   "a": "Samba-Okê"
+  },
+  {
+   "k": "b0be779f0",
+   "f": "Samba-Okê - Martinho da Vila - Canta, Canta, Minha Gente - Karaokê.mp4",
+   "t": "Martinho da Vila",
+   "a": "Samba-Okê"
+  },
+  {
+   "k": "b2715ff20",
+   "f": "Samba-Okê - Xande de Pilares - Clareou - Karaokê.mp4",
+   "t": "Xande de Pilares",
+   "a": "Samba-Okê"
+  },
+  {
+   "k": "b2f1d1524",
+   "f": "samy Palila umama lyrics.mp4",
+   "t": "samy Palila umama",
+   "a": ""
+  },
+  {
+   "k": "b62111f92",
+   "f": "Sandra Mbuyi _ Goodness (version karaoke) - Godly Karaoke (480p, h264, youtube).mp4",
+   "t": "Godly (480p, h264, youtube)",
+   "a": "Sandra Mbuyi _ Goodness"
+  },
+  {
+   "k": "bc0d0140e",
+   "f": "SantanaGarina Ingrata(Karaoke).mp4",
+   "t": "SantanaGarina Ingrata",
+   "a": ""
+  },
+  {
+   "k": "b01a97af8",
+   "f": "SARA TAVARES - CHAMAR A MUSICA (@mespetitskaraokes).mp4",
+   "t": "CHAMAR A MUSICA",
+   "a": "SARA TAVARES"
+  },
+  {
+   "k": "be2f6586b",
+   "f": "Sara Tavares-One Love(Karaoke).mp4",
+   "t": "Sara Tavares-One Love",
+   "a": ""
+  },
+  {
+   "k": "b1d9903a7",
+   "f": "SE EU SOUBESSE .C4.mp4",
+   "t": "SE EU SOUBESSE .C4",
+   "a": ""
+  },
+  {
+   "k": "bef92eb75",
+   "f": "Segredo Clichê - Giana (Karaokê Version) Playback _📝Letra & Música.mp4",
+   "t": "Giana _📝Letra & Música",
+   "a": "Segredo Clichê"
+  },
+  {
+   "k": "bea0d1739",
+   "f": "Seu Jorge - Burguesinha (Versão Karaokê).mp4",
+   "t": "Burguesinha",
+   "a": "Seu Jorge"
+  },
+  {
+   "k": "bf0e26671",
+   "f": "Shape of You   Ed Sheeran   Karaoke Version   KaraFu.mp4",
+   "t": "Shape of You Ed Sheeran Version KaraFu",
+   "a": ""
+  },
+  {
+   "k": "bee3509da",
+   "f": "Soraia Ramos - Quero Fugir (versão Karaokê).mp4",
+   "t": "Quero Fugir",
+   "a": "Soraia Ramos"
+  },
+  {
+   "k": "b7721439d",
+   "f": "Starboy ft. Daft Punk - The Weeknd Karaoke 【With Guide Melody】 Instrumental.mp4",
+   "t": "The Weeknd 【With Guide Melody】",
+   "a": "Starboy ft. Daft Punk"
+  },
+  {
+   "k": "bf21bafc9",
+   "f": "Stickwitu - Pussycat Dolls (Karaoke Version) (1).mp4",
+   "t": "Pussycat Dolls (1)",
+   "a": "Stickwitu"
+  },
+  {
+   "k": "b21540c2c",
+   "f": "Stickwitu - Pussycat Dolls (Karaoke Version).mp4",
+   "t": "Pussycat Dolls",
+   "a": "Stickwitu"
+  },
+  {
+   "k": "be1b18121",
+   "f": "STIVIE WONDER-PASTINE PARADISE.mp4",
+   "t": "STIVIE WONDER-PASTINE PARADISE",
+   "a": ""
+  },
+  {
+   "k": "b830560e4",
+   "f": "Sua Boca Mente - Zé Felipe, Ana Castela (Karaokê Version) - Singer! Karaokê (480p, h264, youtube).mp4",
+   "t": "Zé Felipe, Ana Castela",
+   "a": "Sua Boca Mente"
+  },
+  {
+   "k": "b752e445d",
+   "f": "SUOER HOMEM LIRIANY.mp4",
+   "t": "SUOER HOMEM LIRIANY",
+   "a": ""
+  },
+  {
+   "k": "b1640fd82",
+   "f": "super homem-liryany.mp4",
+   "t": "super homem-liryany",
+   "a": ""
+  },
+  {
+   "k": "b4d94b974",
+   "f": "SWV - Weak (Karaoke Version) - Sing King (480p, h264, youtube).mp4",
+   "t": "Weak",
+   "a": "SWV"
+  },
+  {
+   "k": "b21c9a9fb",
+   "f": "Só Pra Contrariar  - Me  Perdoa - Karaokê.mp4",
+   "t": "Me Perdoa",
+   "a": "Só Pra Contrariar"
+  },
+  {
+   "k": "bcc6131d2",
+   "f": "Tchutcha  Euclides Da Lomba (Letra  Tradução).mp4",
+   "t": "Tchutcha Euclides Da Lomba (Letra Tradução)",
+   "a": ""
+  },
+  {
+   "k": "b63d1e153",
+   "f": "Telma Lee  Meu vicio.mp4",
+   "t": "Telma Lee Meu vicio",
+   "a": ""
+  },
+  {
+   "k": "b392d3ea0",
+   "f": "TENNAZ. Good vibe letra.mp4",
+   "t": "TENNAZ. Good vibe letra",
+   "a": ""
+  },
+  {
+   "k": "bc040bd07",
+   "f": "THANK YOU FOR LOVING ME - Bon Jovi (HD Karaoke).mp4",
+   "t": "Bon Jovi",
+   "a": "THANK YOU FOR LOVING ME"
+  },
+  {
+   "k": "be12d4336",
+   "f": "The Beatles - Let It Be (Karaoke with Lyrics).mp4",
+   "t": "Let It Be",
+   "a": "The Beatles"
+  },
+  {
+   "k": "b6de7ed18",
+   "f": "The Eagles   Doolin Dalton   Instrumental and Karaoke.mp4",
+   "t": "The Eagles Doolin Dalton and",
+   "a": ""
+  },
+  {
+   "k": "b7ccb8f4c",
+   "f": "The Lazy Song - Bruno Mars (Karaoke Songs With Lyrics - Original Key).mp4",
+   "t": "Bruno Mars",
+   "a": "The Lazy Song"
+  },
+  {
+   "k": "baf2c2fd3",
+   "f": "The Real Slim Shady   Eminem   Karaoke Version   KaraFu[1].mp4",
+   "t": "The Real Slim Shady Eminem Version KaraFu[1]",
+   "a": ""
+  },
+  {
+   "k": "b9a38c6e4",
+   "f": "The Sound of Silence - Disturbed _ Karaoke Version _ KaraFun.mp4",
+   "t": "Disturbed Version _ KaraFun",
+   "a": "The Sound of Silence"
+  },
+  {
+   "k": "b2c1ec4e8",
+   "f": "The Weeknd - Can't Feel My Face (Karaoke Version).mp4",
+   "t": "Can't Feel My Face",
+   "a": "The Weeknd"
+  },
+  {
+   "k": "b1ef76739",
+   "f": "The Weeknd ft. Daft Punk - Starboy (Karaoke Version).mp4",
+   "t": "Starboy",
+   "a": "The Weeknd ft. Daft Punk"
+  },
+  {
+   "k": "b9a687386",
+   "f": "The Worlds Greatest - R.Kelly karaoke.mp4",
+   "t": "R.Kelly",
+   "a": "The Worlds Greatest"
+  },
+  {
+   "k": "b228d88cf",
+   "f": "Thong Song _ Sisqó karaoke.mp4",
+   "t": "Thong Song _ Sisqó",
+   "a": ""
+  },
+  {
+   "k": "b26188d95",
+   "f": "tia.mp4",
+   "t": "tia",
+   "a": ""
+  },
+  {
+   "k": "b338d357c",
+   "f": "Tito Paris - Dança Ma Mi Criola - KARAOKÊ.mp4",
+   "t": "Dança Ma Mi Criola",
+   "a": "Tito Paris"
+  },
+  {
+   "k": "bf601f1e0",
+   "f": "TODAS MANHAS-ROBERTO CARLOS.mp4",
+   "t": "TODAS MANHAS-ROBERTO CARLOS",
+   "a": ""
+  },
+  {
+   "k": "bd8089216",
+   "f": "Toty SaMed-Domingas Kanhary (Karaoke) - Nosso Karaoke - Solta a tua voz (360p, h264, youtube).mp4",
+   "t": "Nosso",
+   "a": "Toty SaMed-Domingas Kanhary"
+  },
+  {
+   "k": "b15f5ea5a",
+   "f": "Turma Do Balão Magico  Amigos Do Peito (Versão Karaokê).mp4",
+   "t": "Turma Do Balão Magico Amigos Do Peito",
+   "a": ""
+  },
+  {
+   "k": "bdf8ea8b6",
+   "f": "Turma Do Balão Magico - Amigos Do Peito (Versão Karaokê).mp4",
+   "t": "Amigos Do Peito",
+   "a": "Turma Do Balão Magico"
+  },
+  {
+   "k": "bad8227f3",
+   "f": "UB40   Impossible Love   Karaoke Version from Zoom Karaok.mp4",
+   "t": "UB40 Impossible Love Version from Zoom",
+   "a": ""
+  },
+  {
+   "k": "b602fd4f2",
+   "f": "umama.mp4",
+   "t": "umama",
+   "a": ""
+  },
+  {
+   "k": "b46ab3a9e",
+   "f": "URNA-NGA.mp4",
+   "t": "URNA-NGA",
+   "a": ""
+  },
+  {
+   "k": "b2f0db5fa",
+   "f": "VANESSA DA MATA  AI AI AI... ( KARAOKE ).mp4",
+   "t": "VANESSA DA MATA AI AI AI...",
+   "a": ""
+  },
+  {
+   "k": "b2acd775a",
+   "f": "Vanessa Da Mata - Gente Feliz - Karaokê.mp4",
+   "t": "Gente Feliz",
+   "a": "Vanessa Da Mata"
+  },
+  {
+   "k": "b2afcc286",
+   "f": "VERDADE ZACA.mp4",
+   "t": "VERDADE ZACA",
+   "a": ""
+  },
+  {
+   "k": "b635ec6af",
+   "f": "Verdinha - Ludmilla (Karaokê Version).mp4",
+   "t": "Ludmilla",
+   "a": "Verdinha"
+  },
+  {
+   "k": "bef2b5365",
+   "f": "VIAJAR-IRINA BARROS.mp4",
+   "t": "VIAJAR-IRINA BARROS",
+   "a": ""
+  },
+  {
+   "k": "bafb3d9f7",
+   "f": "VID-20260508-WA0223.mp4",
+   "t": "VID-20260508-WA0223",
+   "a": ""
+  },
+  {
+   "k": "b339d4076",
+   "f": "videoplayback (30).mp4",
+   "t": "videoplayback (30)",
+   "a": ""
+  },
+  {
+   "k": "b4691ca87",
+   "f": "videoplayback (31).mp4",
+   "t": "videoplayback (31)",
+   "a": ""
+  },
+  {
+   "k": "bf8419677",
+   "f": "videoplayback (32).mp4",
+   "t": "videoplayback (32)",
+   "a": ""
+  },
+  {
+   "k": "bd2bf85b9",
+   "f": "Vira Homem - Marília Mendonça (Karaokê Version).mp4",
+   "t": "Marília Mendonça",
+   "a": "Vira Homem"
+  },
+  {
+   "k": "b255e2ed8",
+   "f": "Viviré Juan Luis Guerra Karaoke.mp4",
+   "t": "Viviré Juan Luis Guerra",
+   "a": ""
+  },
+  {
+   "k": "b0b940d23",
+   "f": "VOCE DJ LEVI.mp4",
+   "t": "VOCE DJ LEVI",
+   "a": ""
+  },
+  {
+   "k": "b10500310",
+   "f": "Wando - Nos Braços Quentes da Paixão (Vocal).MP4",
+   "t": "Nos Braços Quentes da Paixão (Vocal)",
+   "a": "Wando"
+  },
+  {
+   "k": "b6a050990",
+   "f": "Westlife - I Have A Dream (Karaoke Version).mp4",
+   "t": "I Have A Dream",
+   "a": "Westlife"
+  },
+  {
+   "k": "ba802dd23",
+   "f": "Where Is The Love   Black Eyed Peas (Karaoke Version[1].mp4",
+   "t": "Where Is The Love Black Eyed Peas",
+   "a": ""
+  },
+  {
+   "k": "b62e14a95",
+   "f": "Whitney Houston  I Have Nothing (Karaoke Version).mp4",
+   "t": "Whitney Houston I Have Nothing",
+   "a": ""
+  },
+  {
+   "k": "b1a111889",
+   "f": "Whitney Houston - I Will Always Love You (Karaoke With Lyrics) @StingrayKaraoke.mp4",
+   "t": "I Will Always Love You @StingrayKaraoke",
+   "a": "Whitney Houston"
+  },
+  {
+   "k": "b6f999306",
+   "f": "XXXTentacion - Moonlight (Karaoke Version).mp4",
+   "t": "Moonlight",
+   "a": "XXXTentacion"
+  },
+  {
+   "k": "b7700bdc5",
+   "f": "y2mate.com - Roberto Carlos Amigo Karaokê_480p (1).mp4",
+   "t": "Roberto Carlos Amigo Karaokê_480p (1)",
+   "a": "y2mate.com"
+  },
+  {
+   "k": "b0c9b78e6",
+   "f": "Yola ArAujo  - Meu Segredo (  Prod Tenente Still ) Karaoke.mp4",
+   "t": "Meu Segredo ( Prod Tenente Still )",
+   "a": "Yola ArAujo"
+  },
+  {
+   "k": "b1e4f5ee6",
+   "f": "Yola Semedo - Desliga_mixed.mp4",
+   "t": "Desliga_mixed",
+   "a": "Yola Semedo"
+  },
+  {
+   "k": "b2705a0e6",
+   "f": "Yuri da Cunha & Paulo Flores - KALUMBA YO (KARAOKÊ).mp4",
+   "t": "KALUMBA YO",
+   "a": "Yuri da Cunha & Paulo Flores"
+  },
+  {
+   "k": "b152aea9a",
+   "f": "Yuri da Cunha canta artur nunes (KARAOKE) Kizua ki ngi fua.mp4",
+   "t": "Yuri da Cunha canta artur nunes Kizua ki ngi fua",
+   "a": ""
+  },
+  {
+   "k": "bf4a416ed",
+   "f": "Zahara  Loliwe  Karaoke ( Instrumental  Lyrics).mp4",
+   "t": "Zahara Loliwe ( )",
+   "a": ""
+  },
+  {
+   "k": "b43c52cad",
+   "f": "ZECA PAGODINHO - UMA PROVA DE AMOR ( KARAOKÊ ).mp4",
+   "t": "UMA PROVA DE AMOR",
+   "a": "ZECA PAGODINHO"
+  },
+  {
+   "k": "bbb27f11d",
+   "f": "ZEZE DI CAMARGO E LUCIANO - SEM VOCÊ ( KARAOKÊ ).mp4",
+   "t": "SEM VOCÊ",
+   "a": "ZEZE DI CAMARGO E LUCIANO"
+  },
+  {
+   "k": "bc68f6a92",
+   "f": "Zona de Perigo - Léo Santana (Karaokê Version).mp4",
+   "t": "Léo Santana",
+   "a": "Zona de Perigo"
+  },
+  {
+   "k": "b83b6155c",
+   "f": "Zé Cax  Tita  Legenda em Kimbundo e Português.mp4",
+   "t": "Zé Cax Tita Legenda em Kimbundo e Português",
+   "a": ""
   }
  ]
 }
