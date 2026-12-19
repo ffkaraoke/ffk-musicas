@@ -45,11 +45,12 @@ def main():
     base = a['downloadUrl'].rstrip('/') + '/file/' + nome_b + '/'
     if BASE_CLOUDFLARE.strip():
         base = BASE_CLOUDFLARE.strip().rstrip('/') + '/'
-    antigos = {}
+    antigos, so_u = {}, []
     if os.path.exists(SAIDA):
         try:
             for m in json.load(open(SAIDA, encoding='utf-8')).get('musicas', []):
                 if m.get('f'): antigos[m['f']] = m
+                elif m.get('u'): so_u.append(m)   # músicas com link próprio (ex.: GitHub): nunca apagar
         except Exception:
             pass
     ficheiros, inicio = [], None
@@ -60,12 +61,16 @@ def main():
         ficheiros += [f['fileName'] for f in r['files'] if f['fileName'].lower().endswith(EXT)]
         inicio = r.get('nextFileName')
         if not inicio: break
+    if not ficheiros and antigos:
+        print('AVISO: o Backblaze devolveu 0 ficheiros de vídeo. Lista antiga mantida, nada foi apagado.'); sys.exit(1)
     musicas = []
     for f in sorted(ficheiros, key=str.lower):
         if f in antigos:
             musicas.append(antigos[f]); continue
         t, c = titulo_cantor(f)
         musicas.append({'k': 'b' + hashlib.sha1(f.encode('utf-8')).hexdigest()[:8], 'f': f, 't': t, 'a': c})
+    vistas = set(m['k'] for m in musicas)
+    musicas += [m for m in so_u if m.get('k') not in vistas]
     json.dump({'base': base, 'musicas': musicas}, open(SAIDA, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('\nPronto: %d músicas escritas em %s' % (len(musicas), SAIDA))
     print('Abra o ficheiro e corrija os títulos/cantores que ficaram trocados (campos "t" e "a").')
