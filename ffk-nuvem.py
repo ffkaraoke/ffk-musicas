@@ -53,12 +53,15 @@ def main():
                 elif m.get('u'): so_u.append(m)   # músicas com link próprio (ex.: GitHub): nunca apagar
         except Exception:
             pass
-    ficheiros, inicio = [], None
+    ficheiros, inicio, fora = [], None, {}
     while True:
         corpo = {'bucketId': bid, 'maxFileCount': 1000}
         if inicio: corpo['startFileName'] = inicio
         r = pede(a['apiUrl'] + '/b2api/v2/b2_list_file_names', corpo, {'Authorization': a['authorizationToken']})
-        ficheiros += [f['fileName'] for f in r['files'] if f['fileName'].lower().endswith(EXT)]
+        for f in r['files']:
+            n = f['fileName']
+            if n.lower().endswith(EXT): ficheiros.append(n)
+            else: fora[os.path.splitext(n)[1].lower() or '(sem extensão)'] = fora.get(os.path.splitext(n)[1].lower() or '(sem extensão)', 0) + 1
         inicio = r.get('nextFileName')
         if not inicio: break
     if not ficheiros and antigos:
@@ -72,6 +75,7 @@ def main():
     vistas = set(m['k'] for m in musicas)
     musicas += [m for m in so_u if m.get('k') not in vistas]
     json.dump({'base': base, 'musicas': musicas}, open(SAIDA, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    if fora: print('\nFicheiros NÃO incluídos (não são vídeo): ' + ', '.join('%s=%d' % (k, v) for k, v in sorted(fora.items(), key=lambda x: -x[1])))
     print('\nPronto: %d músicas escritas em %s' % (len(musicas), SAIDA))
     print('Abra o ficheiro e corrija os títulos/cantores que ficaram trocados (campos "t" e "a").')
     print('Depois carregue o %s na raiz do repositório ffk-musicas (Upload files).' % SAIDA)
