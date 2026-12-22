@@ -2,16 +2,418 @@
  "base": "https://ffk-musicas.ffkaraokee.workers.dev/",
  "musicas": [
   {
+   "k": "bda99587c",
+   "f": "#KARAOKE Rui Orlando - Te Amo Tanto.mp4",
+   "t": "Te Amo Tanto",
+   "a": "# Rui Orlando"
+  },
+  {
+   "k": "babdafa48",
+   "f": "(FREE) Afro Drill x Brazilian Funk Type Beat 2024 - _SWEET_.mp4",
+   "t": "_SWEET",
+   "a": "(FREE) Afro Drill x Brazilian Funk Type Beat 2024"
+  },
+  {
+   "k": "b431d08d0",
+   "f": "(FREE) R&B Acoustic Guitar Type Beat - _Focus On Me_ (1).mp4",
+   "t": "_Focus On Me_ (1)",
+   "a": "(FREE) R&B Acoustic Guitar Type Beat"
+  },
+  {
+   "k": "b47a50a14",
+   "f": "(FREE) R&B Acoustic Guitar Type Beat - _Focus On Me_.mp4",
+   "t": "_Focus On Me",
+   "a": "(FREE) R&B Acoustic Guitar Type Beat"
+  },
+  {
+   "k": "bd30a39fc",
+   "f": "(FREE) R&B Acoustic Guitar Type Beat _ _Gone_.mp4",
+   "t": "(FREE) R&B Acoustic Guitar Type Beat _ _Gone",
+   "a": ""
+  },
+  {
+   "k": "b09be2877",
+   "f": "(FREE) R&B Type Beat - _My Destiny_.mp4",
+   "t": "_My Destiny",
+   "a": "(FREE) R&B Type Beat"
+  },
+  {
+   "k": "bd619cf1e",
+   "f": "(FREE) West African Drill Type Beat  X Instrumental Mbalax  _ _MANA_ (1).mp4",
+   "t": "(FREE) West African Drill Type Beat X Mbalax _ _MANA_ (1)",
+   "a": ""
+  },
+  {
+   "k": "bb935e2c7",
+   "f": "(FREE) West African Drill Type Beat  X Instrumental Mbalax  _ _MANA_.mp4",
+   "t": "(FREE) West African Drill Type Beat X Mbalax _ _MANA",
+   "a": ""
+  },
+  {
+   "k": "b4072ca9e",
+   "f": "(KARAOKE with vocal) SPANISH GUITAR toni braxton.mp4",
+   "t": "SPANISH GUITAR toni braxton",
+   "a": ""
+  },
+  {
+   "k": "bdb694faa",
+   "f": "(Karaoke) Além Mar - Deixa-me Olhar.mp4",
+   "t": "Deixa-me Olhar",
+   "a": "Além Mar"
+  },
+  {
+   "k": "bbc52bdc0",
+   "f": "(KARAOKE) Michel Telo - Ai se eu te pego.mp4",
+   "t": "Ai se eu te pego",
+   "a": "Michel Telo"
+  },
+  {
+   "k": "bb8a2d87b",
+   "f": "(Karaoke) Stan Walker  I AM (With BV).mp4",
+   "t": "Stan Walker I AM (With BV)",
+   "a": ""
+  },
+  {
+   "k": "bca349229",
+   "f": "(Karaokê) - Sorriso Maroto - Assim Você Mata o Papai.mp4",
+   "t": "Assim Você Mata o Papai",
+   "a": "Sorriso Maroto"
+  },
+  {
+   "k": "b20193936",
+   "f": "(Karaokê) Fui Fiel - Gusttavo Lima.mp4",
+   "t": "Gusttavo Lima",
+   "a": "Fui Fiel"
+  },
+  {
+   "k": "b960b6f38",
+   "f": "(letra) Anderson Mário - Chama todos 2022 -áudio-Lyrics- @A LETRA MAIS BELA.mp4",
+   "t": "Chama todos 2022 -áudio",
+   "a": "(letra) Anderson Mário"
+  },
+  {
+   "k": "b3ae28d8e",
+   "f": "(PLAYBACK) VASO DE ALABASTRO - ARAUTOS DO REI.mp4",
+   "t": "ARAUTOS DO REI",
+   "a": "( ) VASO DE ALABASTRO"
+  },
+  {
+   "k": "b7e55f586",
+   "f": "(Sittin' On) The Dock Of The Bay in the Style of _Otis Redding_ karaoke with lyrics (no lead vocal).mp4",
+   "t": "(Sittin' On) The Dock Of The Bay in the Style of _Otis Redding with (no lead vocal)",
+   "a": ""
+  },
+  {
+   "k": "b5b981342",
+   "f": "(Sittin' On) The Dock Of The Bay in the Style of _Otis Redding_ with lyrics (with lead vocal).mp4",
+   "t": "(Sittin' On) The Dock Of The Bay in the Style of _Otis Redding_ with (with lead vocal)",
+   "a": ""
+  },
+  {
+   "k": "bc8089883",
+   "f": "(You Drive Me) Crazy in the Style of _Britney Spears_ karaoke video with lyrics (with lead vocal).mp4",
+   "t": "(You Drive Me) Crazy in the Style of _Britney Spears video with (with lead vocal)",
+   "a": ""
+  },
+  {
+   "k": "bea3f5e53",
+   "f": "- Karaoke -  O sole mio.mp4",
+   "t": "O sole mio",
+   "a": ""
+  },
+  {
+   "k": "bcd613686",
+   "f": "- Karaoke - ( A noite do meu bem ) Dolores Duran.mp4",
+   "t": "( A noite do meu bem ) Dolores Duran",
+   "a": ""
+  },
+  {
+   "k": "b8ae81ff5",
+   "f": "- Karaoke - ( Tocando em Frente ) Almir Sater.mp4",
+   "t": "( Tocando em Frente ) Almir Sater",
+   "a": ""
+  },
+  {
+   "k": "bb92d0b62",
+   "f": "- Karaoke - Abba - Dancing Queen karaoke HD.mp4",
+   "t": "Dancing Queen HD",
+   "a": "Abba"
+  },
+  {
+   "k": "b8b982f43",
+   "f": "- Karaoke - adios muchachos karaoke.mp4",
+   "t": "adios muchachos",
+   "a": ""
+  },
+  {
+   "k": "b1386664b",
+   "f": "- Karaoke - Alci Acosta La copa rota Karaoke.mp4",
+   "t": "Alci Acosta La copa rota",
+   "a": ""
+  },
+  {
+   "k": "b37fc970e",
+   "f": "- Karaoke - Alma Corazon y Vida  - Criollo - Vals.mp4",
+   "t": "Criollo",
+   "a": "Alma Corazon y Vida"
+  },
+  {
+   "k": "bb71ef06c",
+   "f": "- Karaoke - ALMIR SATER TOCANDO EM FRENTE.mp4",
+   "t": "ALMIR SATER TOCANDO EM FRENTE",
+   "a": ""
+  },
+  {
+   "k": "bfd48a79e",
+   "f": "- Karaoke - Ansiedad Nat King Cole.mp4",
+   "t": "Ansiedad Nat King Cole",
+   "a": ""
+  },
+  {
+   "k": "b0d27bcc2",
+   "f": "- Karaoke - AQUELLOS OJOS VERDES-KARAOKE.mp4",
+   "t": "AQUELLOS OJOS VERDES",
+   "a": ""
+  },
+  {
+   "k": "beb9ef40f",
+   "f": "- Karaoke - Armando Manzanero - Adoro.mpg.mp4",
+   "t": "Adoro.mpg",
+   "a": "Armando Manzanero"
+  },
+  {
+   "k": "b7d039667",
+   "f": "- Karaoke - Armando Manzanero - Esta tarde vi llover.mpg.mp4",
+   "t": "Esta tarde vi llover.mpg",
+   "a": "Armando Manzanero"
+  },
+  {
+   "k": "b58313fc7",
+   "f": "- Karaoke - Nat King Cole - Quizas quizas quizas.mp4",
+   "t": "Quizas quizas quizas",
+   "a": "Nat King Cole"
+  },
+  {
+   "k": "b39c0e6d6",
+   "f": "- Leandro e Leonardo - Mais uma noite sem você[via torchbrowser.com]Karaokê.mp4",
+   "t": "Mais uma noite sem você[via torchbrowser.com]",
+   "a": "Leandro e Leonardo"
+  },
+  {
+   "k": "b1ea83d25",
+   "f": "---Filha - Rick -u0026 Renner (KARAOKE COMPLETO).mp4",
+   "t": "Rick -u0026 Renner",
+   "a": "Filha"
+  },
+  {
+   "k": "ba9e7d197",
+   "f": "---Karametade - Nunca Vou Deixar Você - karaokê - Compre no site- www.cdkaraoke.com.br - YouTube.mp4",
+   "t": "Nunca Vou Deixar Você",
+   "a": "Karametade"
+  },
+  {
+   "k": "bf5bf36d9",
+   "f": "---Rick -u0026 Renner - Ela é Demais [KARAOKE -_ INSTRUMENTAL].mp4",
+   "t": "Ela é Demais",
+   "a": "Rick -u0026 Renner"
+  },
+  {
+   "k": "b0d72ef22",
+   "f": "---Vavá - Convite de casamento (Karaokê).mp4",
+   "t": "Convite de casamento",
+   "a": "Vavá"
+  },
+  {
+   "k": "b7cd7034c",
+   "f": "-ALCIONE-CORAÇÃO-DE-PORCELANA-kARAOKÊ_70.mp4",
+   "t": "ALCIONE-CORAÇÃO-DE-PORCELANA-kARAOKÊ_70",
+   "a": ""
+  },
+  {
+   "k": "b0a3b57fc",
+   "f": "-Karaoke-Meu-Coração-Só-Quer-Chorar-Zezé_10.mp4",
+   "t": "Meu-Coração-Só-Quer-Chorar-Zezé_10",
+   "a": ""
+  },
+  {
+   "k": "b975d8cab",
+   "f": "-Karaoke-Scatman-s-World-WITH-FULL-SCAT-_17.mp4",
+   "t": "Scatman-s-World-WITH-FULL-SCAT-_17",
+   "a": ""
+  },
+  {
+   "k": "ba71b7e8f",
+   "f": "-Karaoke-Scatman-s-World-WITH-FULL-SCAT-_68.mp4",
+   "t": "Scatman-s-World-WITH-FULL-SCAT-_68",
+   "a": ""
+  },
+  {
+   "k": "b4067e2d8",
+   "f": "...Baby One More Time in the style of Britney Spears karaoke video.mp4",
+   "t": "...Baby One More Time in the style of Britney Spears video",
+   "a": ""
+  },
+  {
+   "k": "b2bf5d215",
+   "f": ".mp4",
+   "t": ".mp4",
+   "a": ""
+  },
+  {
+   "k": "be84aefb4",
+   "f": ".pending-1669320664-y2mate.com - Ariana Grande  Dangerous Woman  Karaoke Version from Zoom Karaoke_v720P.mp4",
+   "t": "Ariana Grande Dangerous Woman Version from Zoom Karaoke_v720P",
+   "a": ".pending-1669320664-y2mate.com"
+  },
+  {
+   "k": "bee3652fa",
+   "f": ".trashed-1776772028-Os quatro Kazanga karaoke(360p)_1772220852405.mp4",
+   "t": ".trashed-1776772028-Os quatro Kazanga (360p)_1772220852405",
+   "a": ""
+  },
+  {
+   "k": "bc72a8640",
+   "f": ".trashed-1776772029-Anderson Mário Profetizar Karaoke IPKARAOKE(360p)_1772227208914.mp4",
+   "t": ".trashed-1776772029-Anderson Mário Profetizar IPKARAOKE(360p)_1772227208914",
+   "a": ""
+  },
+  {
+   "k": "b05fdec6e",
+   "f": "0053_AMALIA.mp4",
+   "t": "0053_AMALIA",
+   "a": ""
+  },
+  {
+   "k": "b548325cb",
+   "f": "0070_QUE_DEUS_ME_PERDOE.mp4",
+   "t": "0070_QUE_DEUS_ME_PERDOE",
+   "a": ""
+  },
+  {
+   "k": "bd57e05e5",
+   "f": "01791 -Elymar Santos [Amor Sem Censura] Karaokê R.L.nasuatela (Inscreva-se é da um 👍🙏🗣️🎙️🎶).mp4",
+   "t": "01791 -Elymar Santos [Amor Sem Censura] R.L.nasuatela (Inscreva-se é da um 👍🙏🗣️🎙️🎶)",
+   "a": ""
+  },
+  {
+   "k": "b7b14d862",
+   "f": "01791_-Elymar_Santos_[Amor_Sem_Censura]_Karaokê_R.L.nasuatela__Inscreva-se_é_da_um_👍🙏🗣️🎙️🎶_(480p).mp4",
+   "t": "01791_-Elymar_Santos_[Amor_Sem_Censura]_Karaokê_R.L.nasuatela__Inscreva-se_é_da_um_👍🙏🗣️🎙️🎶_(480p)",
+   "a": ""
+  },
+  {
+   "k": "b84544b27",
+   "f": "01Trem da alegria - Uni duni te - Karaoke.mp4",
+   "t": "Uni duni te",
+   "a": "01Trem da alegria"
+  },
+  {
+   "k": "ba8684803",
+   "f": "0291_A_JULIA_FLORISTA.mp4",
+   "t": "0291_A_JULIA_FLORISTA",
+   "a": ""
+  },
+  {
+   "k": "bacf94ae8",
+   "f": "04290  Martinho Da Vila  PRA PODER TE AMAR ==KaraokeVideoke  Playback  Raf electronics.mp4",
+   "t": "04290 Martinho Da Vila PRA PODER TE AMAR ==KaraokeVideoke Raf electronics",
+   "a": ""
+  },
+  {
+   "k": "b441c3e3c",
+   "f": "06_-_Andam_Ai(360p).mp4",
+   "t": "06_-_Andam_Ai(360p)",
+   "a": ""
+  },
+  {
    "k": "b2c13c481",
    "f": "07353 - Lindomar Castilho - EU AMO SUA MÃE -==Karaoke–Videoke – Playback - Raf electronics.mp4",
    "t": "Lindomar Castilho",
    "a": "07353"
   },
   {
+   "k": "b763c38ac",
+   "f": "1 95 Song   August  Spur Of The Moment.mp4",
+   "t": "1 95 Song August Spur Of The Moment",
+   "a": ""
+  },
+  {
+   "k": "b70de4d9d",
+   "f": "1 Milhão LETRA  Kelson Most Wanted ft Riko IV Trapstar Mulatooh Tio Edson Addy Buxexa_480p.mp4",
+   "t": "1 Milhão LETRA Kelson Most Wanted ft Riko IV Trapstar Mulatooh Tio Edson Addy Buxexa_480p",
+   "a": ""
+  },
+  {
+   "k": "be169124d",
+   "f": "10 - Bella Senza Anima - Karaoke.mp4",
+   "t": "Bella Senza Anima",
+   "a": "10"
+  },
+  {
+   "k": "b49bca479",
+   "f": "10 Re tratamento  Da Weasel  GSM07_360p.mp4",
+   "t": "10 Re tratamento Da Weasel GSM07_360p",
+   "a": ""
+  },
+  {
+   "k": "bd47d37e9",
+   "f": "1061___E_por_Amor.mp4",
+   "t": "1061___E_por_Amor",
+   "a": ""
+  },
+  {
+   "k": "b578274d6",
+   "f": "11-WANESSA CAMARGO-Não resisto a nós dois.mp4",
+   "t": "11-WANESSA CAMARGO-Não resisto a nós dois",
+   "a": ""
+  },
+  {
    "k": "b060e6868",
    "f": "12 HORAS - Dilsinho (KARAOKÊ VERSION).mp4",
    "t": "Dilsinho",
    "a": "12 HORAS"
+  },
+  {
+   "k": "b0c1d011b",
+   "f": "12_HORAS_-_Dilsinho__KARAOKÊ_VERSION____com_Back_Vocal(720p).mp4",
+   "t": "12_HORAS_-_Dilsinho__KARAOKÊ_VERSION____com_Back_Vocal(720p)",
+   "a": ""
+  },
+  {
+   "k": "bf9e14cc5",
+   "f": "14 Bis   Espanhola.mp4",
+   "t": "14 Bis Espanhola",
+   "a": ""
+  },
+  {
+   "k": "b074bf32f",
+   "f": "14 Bis   Todo azul do mar F.mp4",
+   "t": "14 Bis Todo azul do mar F",
+   "a": ""
+  },
+  {
+   "k": "b36420d0c",
+   "f": "14 Bis - Caçador de MIm.mp4",
+   "t": "Caçador de MIm",
+   "a": "14 Bis"
+  },
+  {
+   "k": "b88146c7c",
+   "f": "14 Bis - Espanhola.mp4",
+   "t": "Espanhola",
+   "a": "14 Bis"
+  },
+  {
+   "k": "b67fd5746",
+   "f": "14 BIS - linda juventude.mp4",
+   "t": "linda juventude",
+   "a": "14 BIS"
+  },
+  {
+   "k": "b485c959e",
+   "f": "14 Bis - Natural.mp4",
+   "t": "Natural",
+   "a": "14 Bis"
   },
   {
    "k": "baf11cf48",
